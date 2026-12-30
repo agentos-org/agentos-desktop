@@ -1,0 +1,66 @@
+{
+    "version": "2.0.0",
+    "mirror": "https://hf-mirror.com",
+    "models": [
+        {
+            "id": "qwen3-tts-0.6b-q8_0",
+            "name": "qwen3-tts-0.6b",
+            "description": "Qwen3-TTS 0.6B, lightweight text-to-speech model with 9 preset voices and 10 languages",
+            "descriptionZh": "Qwen3-TTS 0.6B，轻量级文本转语音模型，支持9种预设音色和10种语言",
+            "provider": "Alibaba",
+            "task": "tts",
+            "input": [
+                "text"
+            ],
+            "output": [
+                "audio"
+            ],
+            "capabilities": {
+                "vision": false,
+                "tool_call": false,
+                "stream": true,
+                "reasoning": false
+            },
+            "parameters": "0.6B",
+            "paramsB": 0.6,
+            "quantization": "Q8_0",
+            "sizeGB": 1.33,
+            "minRAMGB": 4,
+            "downloadUrl": "{mirror}/khimaros/Qwen3-TTS-12Hz-0.6B-CustomVoice-GGUF/resolve/main/Qwen3-TTS-12Hz-0.6B-CustomVoice-Q8_0.gguf",
+            "vocoderUrl": "{mirror}/khimaros/Qwen3-TTS-Tokenizer-12Hz-GGUF/resolve/main/Qwen3-TTS-Tokenizer-12Hz-F16.gguf",
+            "vocoderSizeGB": 0.34,
+            "repoId": "khimaros/Qwen3-TTS-12Hz-0.6B-CustomVoice-GGUF",
+            "context_size": 4096
+        },
+        {
+            "id": "qwen3-tts-1.7b-q8_0",
+            "name": "qwen3-tts-1.7b",
+            "description": "Qwen3-TTS 1.7B, higher quality TTS with voice steering, 9 preset voices and 10 languages",
+            "descriptionZh": "Qwen3-TTS 1.7B，更高质量的文本转语音模型，支持声音风格指令控制、9种预设音色和10种语言",
+            "provider": "Alibaba",
+            "task": "tts",
+            "input": [
+                "text"
+            ],
+            "output": [
+                "audio"
+            ],
+            "capabilities": {
+                "vision": false,
+                "tool_call": false,
+                "stream": true,
+                "reasoning": false
+            },
+            "parameters": "1.7B",
+            "paramsB": 1.7,
+            "quantization": "Q8_0",
+            "sizeGB": 2.43,
+            "minRAMGB": 6,
+            "downloadUrl": "{mirror}/khimaros/Qwen3-TTS-12Hz-1.7B-CustomVoice-GGUF/resolve/main/Qwen3-TTS-12Hz-1.7B-CustomVoice-Q8_0.gguf",
+            "vocoderUrl": "{mirror}/khimaros/Qwen3-TTS-Tokenizer-12Hz-GGUF/resolve/main/Qwen3-TTS-Tokenizer-12Hz-F16.gguf",
+            "vocoderSizeGB": 0.34,
+            "repoId": "khimaros/Qwen3-TTS-12Hz-1.7B-CustomVoice-GGUF",
+            "context_size": 4096
+        }
+    ]
+}

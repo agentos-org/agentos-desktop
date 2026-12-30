@@ -1,0 +1,149 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
+importers:
+
+  .:
+    devDependencies:
+      '@litevar/vitul':
+        specifier: 0.5.4
+        version: 0.5.4
+
+packages:
+
+  '@litevar/vitul-cli-darwin-arm64@3.5.4':
+    resolution: {integrity: sha512-QE5cjrzoEfKCdJkiO3spUrErpaRF8yW/avk2/QqaxsrUoT+IO6CPE6Zq4hj2fLqwW85Bbz3TatfZwii1AOpKYQ==}
+    engines: {node: '>= 10'}
+    cpu: [arm64]
+    os: [darwin]
+
+  '@litevar/vitul-cli-darwin-x64@3.5.4':
+    resolution: {integrity: sha512-o1BwmITy1JMnrHZnxVo1xPV3PItznum4IQOpHVvfkLGdKIYvKTEzpO55BSVvlZaJo5ZaJpOAXJVajWChNpFwng==}
+    engines: {node: '>= 10'}
+    cpu: [x64]
+    os: [darwin]
+
+  '@litevar/vitul-cli-linux-arm-gnueabihf@3.5.4':
+    resolution: {integrity: sha512-fowQQcVP1apLhq8ZsUpwBMVvhAWWFxl/GavEsQXFS2nnYhDSkKoNkNJt2YcsXcr3dvQ68VQnlTVGl12QOlP4BQ==}
+    engines: {node: '>= 10'}
+    cpu: [arm]
+    os: [linux]
+
+  '@litevar/vitul-cli-linux-arm64-gnu@3.5.4':
+    resolution: {integrity: sha512-p1/ggC19NuRualjrN3TX3I7x1jl9zmcDArj8PngTBloDWRRg7w5rwEB2YUUg5XtHWH8l0VyUZv4sB3dy89IlNg==}
+    engines: {node: '>= 10'}
+    cpu: [arm64]
+    os: [linux]
+    libc: [glibc]
+
+  '@litevar/vitul-cli-linux-arm64-musl@3.5.4':
+    resolution: {integrity: sha512-c/ZX0yrpVch+FaAB5mgSWoJQ8SCuiGbwA26fsk/u5nzukVICuJefIfTmfcYWwoBBxhhovLJ8RgAHsyCOE9ppkA==}
+    engines: {node: '>= 10'}
+    cpu: [arm64]
+    os: [linux]
+    libc: [musl]
+
+  '@litevar/vitul-cli-linux-riscv64-gnu@3.5.4':
+    resolution: {integrity: sha512-wlQweLobDH8AgZjG/oX9BbelxG5i5ZJ25GtBrHsA0cNeX7cKFqEnVIljdhcGN7WVUt/D3eRfzTW1+BPyPX1hlQ==}
+    engines: {node: '>= 10'}
+    cpu: [riscv64]
+    os: [linux]
+    libc: [glibc]
+
+  '@litevar/vitul-cli-linux-x64-gnu@3.5.4':
+    resolution: {integrity: sha512-xuEeweVbZBPeS8iuCSNlfSX4Wrbxg9m8i7fCpeva6IJmS4ZfOD/6XIOaAr3f0Ijx3/xILeDHkyAxtyuVnfD+PQ==}
+    engines: {node: '>= 10'}
+    cpu: [x64]
+    os: [linux]
+    libc: [glibc]
+
+  '@litevar/vitul-cli-linux-x64-musl@3.5.4':
+    resolution: {integrity: sha512-XVtMQuHrGYAxhY0e+ODp1SE74BFLVX2Y5MoU3cuEBf2DrsnXay7cHVmOx6QlkXbIm3i82O31xbn/0mQYuxAnpw==}
+    engines: {node: '>= 10'}
+    cpu: [x64]
+    os: [linux]
+    libc: [musl]
+
+  '@litevar/vitul-cli-win32-arm64-msvc@3.5.4':
+    resolution: {integrity: sha512-OrQWpfr8wMPIKbxTB6a6SfZXhOMtld0o63fM1zF+FtmWfkHkZgOVeDqnyYmOuA917hYw0ki13NMog8NRJuHMog==}
+    engines: {node: '>= 10'}
+    cpu: [arm64]
+    os: [win32]
+
+  '@litevar/vitul-cli-win32-ia32-msvc@3.5.4':
+    resolution: {integrity: sha512-ygqtTfh4MbO7CzZoCntyTFAWSven4/LIbdamITuLaSO3gaOSpvOXbNoIrgbYEzKX4KzBRw8SbRpfz25OpD9jig==}
+    engines: {node: '>= 10'}
+    cpu: [ia32]
+    os: [win32]
+
+  '@litevar/vitul-cli-win32-x64-msvc@3.5.4':
+    resolution: {integrity: sha512-UuWs3VXBG1ylbp0S6dQNebgvK8Nrswn+p0Uvk/qHfiEhmMwgw+zzAMjduZFMdfzplWAm3Lp4++ChheeBi7sATw==}
+    engines: {node: '>= 10'}
+    cpu: [x64]
+    os: [win32]
+
+  '@litevar/vitul-cli@3.5.4':
+    resolution: {integrity: sha512-Pv3enhZcm9xRbUuuOs9RkVESYmCOTmfkc0pfEo7wvdSx+KPJRYPIlAyhCDoE6/dAQ130+1i7e8IObWoW33+IsQ==}
+    engines: {node: '>= 10'}
+    hasBin: true
+
+  '@litevar/vitul@0.5.4':
+    resolution: {integrity: sha512-KZPD4FLIxPgDGuFUglc0qeuLvxj2ofVBBSYIzOblB7l66966szhwLXQHNfsijl8SS2jm1YTNzwPHUZXakFZw4w==}
+    engines: {node: '>=18'}
+    hasBin: true
+
+snapshots:
+
+  '@litevar/vitul-cli-darwin-arm64@3.5.4':
+    optional: true
+
+  '@litevar/vitul-cli-darwin-x64@3.5.4':
+    optional: true
+
+  '@litevar/vitul-cli-linux-arm-gnueabihf@3.5.4':
+    optional: true
+
+  '@litevar/vitul-cli-linux-arm64-gnu@3.5.4':
+    optional: true
+
+  '@litevar/vitul-cli-linux-arm64-musl@3.5.4':
+    optional: true
+
+  '@litevar/vitul-cli-linux-riscv64-gnu@3.5.4':
+    optional: true
+
+  '@litevar/vitul-cli-linux-x64-gnu@3.5.4':
+    optional: true
+
+  '@litevar/vitul-cli-linux-x64-musl@3.5.4':
+    optional: true
+
+  '@litevar/vitul-cli-win32-arm64-msvc@3.5.4':
+    optional: true
+
+  '@litevar/vitul-cli-win32-ia32-msvc@3.5.4':
+    optional: true
+
+  '@litevar/vitul-cli-win32-x64-msvc@3.5.4':
+    optional: true
+
+  '@litevar/vitul-cli@3.5.4':
+    optionalDependencies:
+      '@litevar/vitul-cli-darwin-arm64': 3.5.4
+      '@litevar/vitul-cli-darwin-x64': 3.5.4
+      '@litevar/vitul-cli-linux-arm-gnueabihf': 3.5.4
+      '@litevar/vitul-cli-linux-arm64-gnu': 3.5.4
+      '@litevar/vitul-cli-linux-arm64-musl': 3.5.4
+      '@litevar/vitul-cli-linux-riscv64-gnu': 3.5.4
+      '@litevar/vitul-cli-linux-x64-gnu': 3.5.4
+      '@litevar/vitul-cli-linux-x64-musl': 3.5.4
+      '@litevar/vitul-cli-win32-arm64-msvc': 3.5.4
+      '@litevar/vitul-cli-win32-ia32-msvc': 3.5.4
+      '@litevar/vitul-cli-win32-x64-msvc': 3.5.4
+
+  '@litevar/vitul@0.5.4':
+    dependencies:
+      '@litevar/vitul-cli': 3.5.4

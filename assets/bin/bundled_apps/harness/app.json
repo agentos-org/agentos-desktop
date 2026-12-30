@@ -1,0 +1,27 @@
+{
+  "id": "harness",
+  "name": "Harness",
+  "version": "0.1.55",
+  "description": "The built-in Harness workspace for AgentOS Desktop.",
+  "iconColor": "#FFFFFF",
+  "iconBackground": "#24292F",
+  "defaultWidth": 1200,
+  "defaultHeight": 820,
+  "minWidth": 850,
+  "minHeight": 600,
+  "platforms": {
+    "darwin-arm64": "darwin-arm64/AgentOS Harness.app",
+    "darwin-x64": "darwin-x64/AgentOS Harness.app",
+    "windows-x64": "windows-x64/AgentOS Harness/AgentOS Harness.exe"
+  },
+  "bundleId": "com.litevar.agentos.harness",
+  "developerName": "LiteVar",
+  "categoryName": "效率",
+  "englishDescription": "Harness is a desktop workspace for AI agents. It uses AgentOS Harness as the default engine and also supports third-party engines such as Codex and DeepSeek Harness. \n\nOpen a local project folder and describe what you need in plain language. The agent can read your code, edit files, and run commands. \n\nExplore a codebase, troubleshoot issues, and build features in one workspace, where you can check progress and review results at any time.",
+  "chineseDescription": "Harness 是一款桌面 AI 智能体工作台，使用 AgentOS Harness作为默认引擎，同时可选Codex 和 DeepSeek Harness等第三方引擎。\n\n你可以选择本地项目文件夹，用自然语言交代任务，让智能体阅读代码、修改文件、运行命令。\n\n从理解项目到排查问题、实现功能，都能在同一个工作区里完成，并随时查看执行进度和结果。",
+  "supportedLanguages": "English, 中文",
+  "supportedPlatforms": [
+    "macOS",
+    "Windows"
+  ]
+}

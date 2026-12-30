@@ -1,0 +1,16 @@
+[package]
+name = "agentos-desktop-opentool-example"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+async-trait = "0.1"
+axum = "0.7"
+getrandom = { version = "0.2", features = ["std"] }
+hmac = "0.12"
+opentool-rust = { git = "https://github.com/opentool-hub/opentool-rust", rev = "b3ce13e5bc5272d4b6f1e83b0f93d8e433bf6485", version = "0.1.0" }
+reqwest = { version = "0.12", default-features = false, features = ["json"] }
+serde_json = "1"
+sha2 = "0.10"
+tokio = { version = "1", features = ["io-util", "macros", "net", "rt-multi-thread", "signal", "sync", "time"] }

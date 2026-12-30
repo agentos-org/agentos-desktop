@@ -1,0 +1,8 @@
+node_modules/
+src-vitul/target/
+src-vitul/vitul.conf.json
+src-vitul/tauri.conf.json
+src-vitul/gen/
+src-vitul/icons/
+!src-vitul/vitul.conf.json
+!src-vitul/tauri.conf.json

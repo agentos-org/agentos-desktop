@@ -1,0 +1,8 @@
+{
+    "id": "crawler",
+    "version": "0.2.0",
+    "platforms": {
+        "darwin-arm64": "darwin-arm64/server.ots",
+        "windows-x64": "windows-x64/server.ots"
+    }
+}

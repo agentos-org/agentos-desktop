@@ -1,0 +1,19 @@
+name: agentos_stream_progress_test
+publish_to: none
+environment:
+  sdk: ^3.13.0
+
+dev_dependencies:
+  agentos_api:
+    path: ../../packages/agentos-api
+  agentos_harness:
+    path: ../../packages/agentos-harness
+  http: ^1.6.0
+  lints: ^6.0.0
+  shelf: ^1.4.3
+  test: ^1.25.0
+
+hooks:
+  user_defines:
+    sqlite3:
+      source: system

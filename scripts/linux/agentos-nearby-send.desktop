@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Service
+X-KDE-ServiceTypes=KonqPopupMenu/Plugin
+MimeType=all/all;inode/directory;
+Actions=sendWithAgentOS;
+
+[Desktop Action sendWithAgentOS]
+Name=Send with AgentOS
+Name[zh_CN]=通过 AgentOS 发送
+Icon=agentos-desktop
+Exec=sh -c 'PATHS=""; for f in %F; do PATHS="$PATHS\"$f\","; done; PATHS="[${PATHS%,}]"; B64=$(echo -n "$PATHS" | base64 -w 0); xdg-open "agentos://nearby-send?files=$B64"'

@@ -1,0 +1,27 @@
+{
+    "id": "agentos-pet",
+    "name": "Desktop Pet",
+    "version": "0.1.0",
+    "description": "A desktop pet that lives on your screen and works with AgentOS.",
+    "iconColor": "#FFFFFF",
+    "iconBackground": "#D9261C",
+    "defaultWidth": 850,
+    "defaultHeight": 650,
+    "minWidth": 620,
+    "minHeight": 530,
+    "platforms": {
+        "darwin-arm64": "darwin-arm64/AgentOS Pet.app",
+        "windows-x64": "windows-x64/AgentOS Pet/AgentOS Pet.exe"
+    },
+    "bundleId": "com.litevar.agentos.pet",
+    "developerName": "LiteVar",
+    "categoryName": "娱乐",
+    "englishDescription": "Desktop Pet is a cat that lives on your screen.\n\nChoose the AgentOS cat or the OpenTool cat, pet it, feed it and play with it. It roams around, naps, and reacts to what you do on your computer.\n\nOnce you pick a decision model from AgentOS ModelKit, the cat can also decide on its own when to press a button to ask for food, play or a greeting.\n\nUse the entry in the AgentOS menu bar or system tray to show or hide the pet at any time.",
+    "chineseDescription": "桌宠是一只生活在桌面上的猫咪。\n\n你可以选择 AgentOS 猫或 OpenTool 猫，抚摸它、喂它、陪它玩耍。它会在桌面上自由活动、打盹，并对你在电脑上的操作做出反应。\n\n在 AgentOS ModelKit 中选择决策模型后，猫咪还会自己判断什么时候按下按钮，向你讨吃的、求陪玩或打招呼。\n\n你可以随时通过 AgentOS 菜单栏或系统托盘中的入口显示或隐藏桌宠。",
+    "chineseAlias": "桌宠",
+    "supportedLanguages": "English, 中文",
+    "supportedPlatforms": [
+        "macOS",
+        "Windows"
+    ]
+}

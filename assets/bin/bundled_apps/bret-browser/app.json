@@ -1,0 +1,27 @@
+{
+    "id": "bret-browser",
+    "name": "Bret Browser",
+    "version": "0.3.9",
+    "description": "An AI-powered browser with AgentOS, built on Electron + React.",
+    "iconColor": "#FFFFFF",
+    "iconBackground": "#667eea",
+    "defaultWidth": 800,
+    "defaultHeight": 600,
+    "minWidth": 400,
+    "minHeight": 300,
+    "platforms": {
+        "darwin-arm64": "darwin-arm64/Bret.app",
+        "windows-x64": "windows-x64/Bret/Bret.exe"
+    },
+    "bundleId": "com.litevar.agentos.bretBrowser",
+    "developerName": "LiteVar",
+    "categoryName": "浏览器",
+    "englishDescription": "An Agent-native browser, simple and lightweight — the way a browser should be in the AI Agent era.\n\nUnder your instructions, it can operate pages and search the web;\n\nLeave the tedious and hard-to-find entries to Bret;\n\nLet Bret explain the foreign-language pages you can't understand.",
+    "chineseDescription": "Agent原生浏览器，简洁轻便，AI Agent时代的浏览器应该有的样子。\n\n可以在你的指令下，操作页面、搜索网页；\n\n把那些繁琐而难找的入口，交给Bret帮你操作；\n\n把那些看不懂的外文网页，交给Bret给你解释。",
+    "chineseAlias": "Bret浏览器",
+    "supportedLanguages": "English, 中文",
+    "supportedPlatforms": [
+        "macOS",
+        "Windows"
+    ]
+}

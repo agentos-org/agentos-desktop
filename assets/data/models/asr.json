@@ -1,0 +1,96 @@
+{
+    "version": "2.0.0",
+    "mirror": "https://hf-mirror.com",
+    "models": [
+        {
+            "id": "whisper-large-v3-q8_0",
+            "name": "whisper-large-v3",
+            "description": "Whisper Large V3 Q8 model, suitable for speech recognition",
+            "descriptionZh": "Whisper Large V3 Q8 模型，适合语音识别",
+            "provider": "OpenAI",
+            "task": "asr",
+            "input": [
+                "audio"
+            ],
+            "output": [
+                "text"
+            ],
+            "capabilities": {
+                "vision": false,
+                "tool_call": false,
+                "stream": false,
+                "reasoning": false
+            },
+            "parameters": "1.6B",
+            "paramsB": 1.6,
+            "quantization": "Q8_0",
+            "sizeGB": 1.66,
+            "minRAMGB": 2,
+            "downloadUrl": "{mirror}/vonjack/whisper-large-v3-gguf/resolve/main/whisper-large-v3-q8_0.gguf",
+            "repoId": "vonjack/whisper-large-v3-gguf",
+            "context_size": 4096
+        },
+        {
+            "id": "qwen3-asr-0.6b-q8_0",
+            "name": "qwen3-asr-0.6b",
+            "description": "Qwen3-ASR 0.6B Q8 model, supports 30 languages and 22 Chinese dialects with automatic language detection",
+            "descriptionZh": "Qwen3-ASR 0.6B Q8 模型，支持30种语言和22种中文方言，自动语言检测",
+            "provider": "Alibaba",
+            "task": "asr",
+            "input": [
+                "audio"
+            ],
+            "output": [
+                "text"
+            ],
+            "capabilities": {
+                "vision": false,
+                "tool_call": false,
+                "stream": true,
+                "reasoning": false
+            },
+            "parameters": "0.6B",
+            "paramsB": 0.6,
+            "quantization": "Q8_0",
+            "sizeGB": 0.8,
+            "minRAMGB": 2,
+            "downloadUrl": "{mirror}/ggml-org/Qwen3-ASR-0.6B-GGUF/resolve/main/Qwen3-ASR-0.6B-Q8_0.gguf",
+            "mmprojUrl": "{mirror}/ggml-org/Qwen3-ASR-0.6B-GGUF/resolve/main/mmproj-Qwen3-ASR-0.6B-Q8_0.gguf",
+            "mmprojSizeGB": 0.21,
+            "repoId": "ggml-org/Qwen3-ASR-0.6B-GGUF",
+            "engine": "llama",
+            "context_size": 4096
+        },
+        {
+            "id": "qwen3-asr-1.7b-q8_0",
+            "name": "qwen3-asr-1.7b",
+            "description": "Qwen3-ASR 1.7B Q8 model, supports 30 languages and 22 Chinese dialects with automatic language detection",
+            "descriptionZh": "Qwen3-ASR 1.7B Q8 模型，支持30种语言和22种中文方言，自动语言检测",
+            "provider": "Alibaba",
+            "task": "asr",
+            "input": [
+                "audio"
+            ],
+            "output": [
+                "text"
+            ],
+            "capabilities": {
+                "vision": false,
+                "tool_call": false,
+                "stream": true,
+                "reasoning": false
+            },
+            "parameters": "1.7B",
+            "paramsB": 1.7,
+            "quantization": "Q8_0",
+            "sizeGB": 2.17,
+            "minRAMGB": 4,
+            "downloadUrl": "{mirror}/ggml-org/Qwen3-ASR-1.7B-GGUF/resolve/main/Qwen3-ASR-1.7B-Q8_0.gguf",
+            "mmprojUrl": "{mirror}/ggml-org/Qwen3-ASR-1.7B-GGUF/resolve/main/mmproj-Qwen3-ASR-1.7B-Q8_0.gguf",
+            "mmprojSizeGB": 0.36,
+            "repoId": "ggml-org/Qwen3-ASR-1.7B-GGUF",
+            "engine": "llama",
+            "context_size": 4096
+        }
+    ]
+}

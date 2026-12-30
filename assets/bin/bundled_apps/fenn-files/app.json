@@ -1,0 +1,27 @@
+{
+    "id": "fenn-files",
+    "name": "Fenn Files",
+    "version": "0.2.3",
+    "description": "A file manager App enhance by AI Agent.",
+    "iconColor": "#FFFFFF",
+    "iconBackground": "#667eea",
+    "defaultWidth": 800,
+    "defaultHeight": 600,
+    "minWidth": 400,
+    "minHeight": 300,
+    "platforms": {
+        "darwin-arm64": "darwin-arm64/Fenn.app",
+        "windows-x64": "windows-x64/Fenn/Fenn.exe"
+    },
+    "bundleId": "com.litevar.agentos.fennFiles",
+    "developerName": "LiteVar",
+    "categoryName": "内容编辑",
+    "englishDescription": "Tired of monotonous file managers? Fenn can help.\n\nThrough AI Agent, quickly find the files you want and sort out giant files so you can decide whether to delete them to save space.\n\nDon't know how to run command lines? No problem — Fenn runs them for you and explains why they're needed and what risks they carry.",
+    "chineseDescription": "已经厌倦了功能单调的文件管理器，那么Fenn能帮到你。\n\n通过AI Agent，快速找到你想要的文件，梳理出巨型文件供你判断是否删除节省空间。\n\n不懂执行命令行？没关系，Fenn帮你执行，还为你解释为什么要执行、有什么风险。",
+    "chineseAlias": "Fenn文件管理器",
+    "supportedLanguages": "English, 中文",
+    "supportedPlatforms": [
+        "macOS",
+        "Windows"
+    ]
+}

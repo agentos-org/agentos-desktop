@@ -1,0 +1,8 @@
+{
+    "id": "file",
+    "version": "0.1.1",
+    "platforms": {
+        "darwin-arm64": "darwin-arm64/server.ots",
+        "windows-x64": "windows-x64/server.ots"
+    }
+}

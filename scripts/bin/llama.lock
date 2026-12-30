@@ -1,0 +1,6 @@
+# SHA-256 of the official llama.cpp release archives pinned by LLAMA_TAG in versions.env.
+# Digests are the ones GitHub shows for the release assets (https://github.com/ggml-org/llama.cpp/releases/tag/b12973).
+# scripts/update_llama_binaries.sh verifies every download against this file.
+532a020383a8f6a6431a5ea84bf8c65e5cfa8e6be6a89d1f6ef40d5a283b366e  llama-b12973-bin-macos-arm64.tar.gz
+617e10f8d9ad0029660fa2507c330e2141f98fb29c8712af6f4e4af7a2b3785f  llama-b12973-bin-win-cpu-x64.zip
+773341304d3cec928b746586ecc2d7d08a8a03e12dbaef13bc01b5353b1de87e  llama-b12973-bin-win-vulkan-x64.zip

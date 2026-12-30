@@ -1,0 +1,27 @@
+{
+    "id": "cory-text",
+    "name": "Cory Text",
+    "version": "0.7.3",
+    "description": "A text editor enhance by AI Agent.",
+    "iconColor": "#FFFFFF",
+    "iconBackground": "#667eea",
+    "defaultWidth": 800,
+    "defaultHeight": 600,
+    "minWidth": 400,
+    "minHeight": 300,
+    "platforms": {
+        "darwin-arm64": "darwin-arm64/Cory.app",
+        "windows-x64": "windows-x64/Cory/Cory.exe"
+    },
+    "bundleId": "com.litevar.agentos.coryText",
+    "developerName": "LiteVar",
+    "categoryName": "内容编辑",
+    "englishDescription": "A file editor designed for AI Agents.\n\nSupports viewing and editing plain text, Markdown, JSON, CSV/TSV, YAML, Log, and more formats.\n\nFor Markdown, the preview supports zoom in/out, and also supports Reveal-style document presentations.\n\nFor editing, through the AI Agent sidebar, an Agent can read and operate on the editor's content.\n\nTedious manual processing of the past can now be completed by Agents in seconds.",
+    "chineseDescription": "面向AI Agent的文件编辑器。\n\n支持纯文本、Markdown、JSON、CSV/TSV、YAML、Log等格式的查看和编辑。\n\n对于Markdown，预览可支持放大缩小，还支持Reveal方式来做文档演示。\n\n编辑方面，通过AI Agent侧边栏，可以让Agent来读懂、操作编辑器的内容。\n\n过去繁琐的手工处理，现在Agent可以秒级完成。",
+    "chineseAlias": "Cory编辑器",
+    "supportedLanguages": "English, 中文",
+    "supportedPlatforms": [
+        "macOS",
+        "Windows"
+    ]
+}

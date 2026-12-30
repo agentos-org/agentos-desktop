@@ -1,0 +1,73 @@
+name: agentos_desktop
+description: "AgentOS Desktop"
+publish_to: none
+
+version: 1.0.0
+
+environment:
+  sdk: ^3.13.0
+  flutter: ">=3.47.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  get: ^4.7.3
+  http: ^1.2.0
+  path_provider: ^2.1.0
+  path: ^1.9.0
+  file_picker: ^8.0.0
+  tray_manager: ^0.5.3
+  window_manager: ^0.5.2
+  xterm: ^4.0.0
+  flutter_pty: ^0.4.2
+
+  flutter_markdown: ^0.7.4+3
+  intl: ^0.20.2
+  logging: ^1.3.0
+  url_launcher: ^6.2.5
+  crypto: ^3.0.0
+  archive: ^4.0.7
+
+  # Not on pub.dev yet: resolved from the git submodules under packages/ (run `git submodule update --init packages/*`
+  # or scripts/setup.sh). agentos_runtime depends on ../agentos-api, which is why both live side by side.
+  agentos_runtime:
+    path: packages/agentos_runtime
+  agentos_api:
+    path: packages/agentos-api
+  agentos_auth: ^1.0.0
+  agentos_updater: ^0.1.0
+  agentos_kernel: ^0.3.1
+  opentool_daemon: ^0.5.3
+  opentool_dart: ^3.0.0
+  liteagent_sdk_dart: ^0.4.1
+  package_info_plus: ^9.0.0
+  qr_flutter: ^4.1.0
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  sqlite3: ^3.8.0
+  desktop_drop: ^0.7.1
+  flutter_secure_storage: ^10.3.4
+  mcp_dart: ^2.4.5
+  win32: ^5.15.0
+
+dev_dependencies:
+  # The end-to-end tests exercise the API Gateway over real HTTP connections.
+  shelf: ^1.4.2
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+
+flutter:
+  config:
+    enable-swift-package-manager: false
+
+  uses-material-design: true
+
+  assets:
+    - assets/data/models/
+    - assets/icons/
+    - assets/images/

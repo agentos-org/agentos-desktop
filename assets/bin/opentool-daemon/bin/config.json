@@ -1,0 +1,12 @@
+{
+  "version": "0.5.3",
+  "server": {
+    "host": "127.0.0.1",
+    "port": 19627,
+    "prefix": "/opentool-daemon"
+  },
+  "log": {
+    "level": "INFO"
+  },
+  "autoRestore": true
+}

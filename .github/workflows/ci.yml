@@ -1,0 +1,75 @@
+# Continuous integration: what a contributor (or a fork) needs to trust a change.
+#
+#   analyze-and-test   a clean checkout on macOS and Windows: `setup --pub` (the two Dart submodules + `flutter pub get`, exactly what
+#                      CONTRIBUTING.md tells a new contributor to run), the committed pubspec.lock is up to date, `flutter analyze`
+#                      reports no errors, `flutter test` passes. The Windows job is also what proves that scripts\setup.ps1 works.
+#
+# Whether the submodule pins can be fetched by a fresh clone is not checked here: run scripts/check_submodule_pins.sh by hand.
+#
+# The native assets (assets/bin) are not built here: that takes hours and is covered by scripts/setup.sh on a developer machine.
+
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  # The newest patch of the minimum Flutter minor that pubspec.yaml requires (environment.flutter)
+  FLUTTER_VERSION: 3.47.x
+
+jobs:
+  analyze-and-test:
+    name: Analyze and test (${{ matrix.name }})
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: macOS
+            os: macos-latest
+          - name: Windows
+            os: windows-latest
+    steps:
+      - name: Allow long paths (Windows)
+        if: runner.os == 'Windows'
+        run: git config --system core.longpaths true
+
+      # Submodules are initialised by the setup script below (shallow, at the pinned commits), like on a contributor machine
+      - uses: actions/checkout@v4
+
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+          cache: true
+
+      - name: Set up (packages/agentos_runtime, packages/agentos-api, flutter pub get)
+        if: runner.os != 'Windows'
+        run: ./scripts/setup.sh --pub
+
+      - name: Set up (packages/agentos_runtime, packages/agentos-api, flutter pub get) - Windows
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: powershell -ExecutionPolicy Bypass -File scripts\setup.ps1 -Pub
+
+      # Fails when pubspec.yaml (or a pinned submodule that is a path dependency) changed without updating the committed pubspec.lock
+      - name: pubspec.lock is up to date
+        run: flutter pub get --enforce-lockfile
+
+      # Only errors fail the build: the analyzer also reports infos and warnings (a few are known); keep it that way until they are fixed
+      - name: Analyze
+        run: flutter analyze --no-pub --no-fatal-infos --no-fatal-warnings
+
+      - name: Test
+        run: flutter test --no-pub

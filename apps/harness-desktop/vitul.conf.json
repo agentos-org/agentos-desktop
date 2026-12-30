@@ -1,0 +1,41 @@
+{
+  "$schema": "https://schema.vitul.app/config/2.12.0",
+  "schemaVersion": 2,
+  "productName": "AgentOS Harness",
+  "version": "0.1.55",
+  "identifier": "com.litevar.agentosHarness",
+  "build": {
+    "beforeBuildCommand": "pnpm run build:web",
+    "frontendDist": "../../packages/agentos-harness/web/dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "title": "AgentOS Harness",
+        "width": 1200,
+        "height": 820,
+        "minWidth": 850,
+        "minHeight": 600,
+        "resizable": true
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": "all",
+    "icon": [
+      "src-vitul/icons/32x32.png",
+      "src-vitul/icons/128x128.png",
+      "src-vitul/icons/128x128@2x.png",
+      "src-vitul/icons/icon.icns",
+      "src-vitul/icons/icon.ico"
+    ],
+    "macosIcon": {
+      "mode": "passthrough"
+    }
+  }
+}

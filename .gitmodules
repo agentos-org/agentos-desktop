@@ -1,0 +1,80 @@
+[submodule "apps/agentos-chat"]
+	path = apps/agentos-chat
+	url = https://github.com/agentos-org/agentos-chat.git
+	branch = main
+	shallow = true
+[submodule "apps/cory-text"]
+	path = apps/cory-text
+	url = https://github.com/agentos-apps/cory-text.git
+	branch = main
+	shallow = true
+[submodule "apps/fenn-files"]
+	path = apps/fenn-files
+	url = https://github.com/agentos-apps/fenn-files.git
+	branch = main
+	shallow = true
+[submodule "apps/bret-browser"]
+	path = apps/bret-browser
+	url = https://github.com/agentos-apps/bret-browser.git
+	branch = main
+	shallow = true
+[submodule "apps/agentos-pet"]
+	path = apps/agentos-pet
+	url = https://github.com/agentos-org/agentos-pet.git
+	branch = main
+	shallow = true
+[submodule "packages/agentos_runtime"]
+	path = packages/agentos_runtime
+	url = https://github.com/agentos-org/agentos_runtime.git
+	branch = main
+	shallow = true
+[submodule "packages/agentos-api"]
+	path = packages/agentos-api
+	url = https://github.com/agentos-org/agentos-api.git
+	branch = main
+	shallow = true
+[submodule "packages/opentool-server-file"]
+	path = packages/opentool-server-file
+	url = https://github.com/opentool-hub/opentool-server-file.git
+	branch = main
+	shallow = true
+[submodule "packages/opentool-server-websearch"]
+	path = packages/opentool-server-websearch
+	url = https://github.com/opentool-hub/opentool-server-websearch.git
+	branch = main
+	shallow = true
+[submodule "packages/opentool-server-markitdown"]
+	path = packages/opentool-server-markitdown
+	url = https://github.com/opentool-hub/opentool-server-markitdown.git
+	branch = main
+	shallow = true
+[submodule "packages/opentool-server-crawler"]
+	path = packages/opentool-server-crawler
+	url = https://github.com/opentool-hub/opentool-server-crawler.git
+	branch = main
+	shallow = true
+[submodule "packages/agentos-harness"]
+	path = packages/agentos-harness
+	url = https://github.com/agentos-org/agentos-harness.git
+	branch = main
+	shallow = true
+[submodule "packages/liteagent_server_dart"]
+	path = packages/liteagent_server_dart
+	url = https://github.com/LiteVar/liteagent_server_dart.git
+	branch = main
+	shallow = true
+[submodule "packages/opentool-util-cli"]
+	path = packages/opentool-util-cli
+	url = https://github.com/opentool-hub/opentool-util-cli.git
+	branch = main
+	shallow = true
+[submodule "packages/opentool-util-daemon"]
+	path = packages/opentool-util-daemon
+	url = https://github.com/opentool-hub/opentool-util-daemon.git
+	branch = main
+	shallow = true
+[submodule "packages/opentool-server-pty"]
+	path = packages/opentool-server-pty
+	url = https://github.com/opentool-hub/opentool-server-pty.git
+	branch = main
+	shallow = true

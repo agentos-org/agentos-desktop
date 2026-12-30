@@ -1,0 +1,11 @@
+# Git LFS is no longer used. Native binaries are either committed as plain files (assets/bin/whisper,
+# assets/bin/qwen3-tts), fetched from their upstream releases, or built from source. See assets/bin/README.md.
+
+# Shell scripts must keep LF line endings on every platform (CRLF breaks them on Windows checkouts).
+*.sh text eol=lf
+
+# Never touch bundled native binaries (no EOL conversion, no textual diffs).
+*.dylib binary
+*.dll binary
+*.exe binary
+*.ots binary

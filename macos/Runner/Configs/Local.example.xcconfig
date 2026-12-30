@@ -1,0 +1,3 @@
+// Copy this file to Local.xcconfig for machine-specific signing overrides.
+DEVELOPMENT_TEAM_ID = C7JLBL4AXW
+MACOS_CODE_SIGN_IDENTITY = Apple Development

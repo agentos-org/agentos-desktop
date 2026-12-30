@@ -1,0 +1,27 @@
+{
+    "id": "agentos-chat",
+    "name": "AgentOS Chat",
+    "version": "0.4.0",
+    "description": "A chat over AgentOS LLM.",
+    "iconColor": "#FFFFFF",
+    "iconBackground": "#667eea",
+    "defaultWidth": 800,
+    "defaultHeight": 600,
+    "minWidth": 400,
+    "minHeight": 300,
+    "platforms": {
+        "darwin-arm64": "darwin-arm64/Chat.app",
+        "windows-x64": "windows-x64/Chat/Chat.exe"
+    },
+    "bundleId": "com.litevar.agentos.agentosChat",
+    "developerName": "LiteVar",
+    "categoryName": "内容编辑",
+    "englishDescription": "A general-purpose Agent chat tool. When you don't need it, it quietly folds itself away.\n\nIt supports searching, reading web pages, operating files, reading documents, and running command lines — compact yet sufficient capabilities.\n\nThere are also many human-like agents that can help you one-on-one, or join group chats for round-table discussions on topics you care about.",
+    "chineseDescription": "通用Agent聊天工具，不需要它的时候，它会乖乖自己折叠起来；\n\n支持搜索、读网页、操作文件、读取文档、执行命令行，小巧且够用的能力。\n\n还有众多拟人智能体，可以单独为你排忧解难，也能在群聊中圆桌会议讨论你关心的话题。",
+    "chineseAlias": "AgentOS聊天",
+    "supportedLanguages": "English, 中文",
+    "supportedPlatforms": [
+        "macOS",
+        "Windows"
+    ]
+}

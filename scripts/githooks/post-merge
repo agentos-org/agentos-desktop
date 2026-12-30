@@ -1,0 +1,12 @@
+#!/bin/bash
+# post-merge hook: run a lightweight check after every `git pull` (which triggers
+# a merge) and report which components may need re-setup.
+#
+# Installed automatically by scripts/setup.sh (via git config core.hooksPath).
+# This hook only prints information; it does not modify the worktree.
+
+SCRIPT_DIR="$(cd "$(dirname "$0")/.." && pwd)"
+
+if [ -f "$SCRIPT_DIR/post_pull_check.sh" ]; then
+  bash "$SCRIPT_DIR/post_pull_check.sh"
+fi

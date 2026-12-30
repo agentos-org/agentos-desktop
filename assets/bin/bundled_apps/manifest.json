@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "apps": [
+    "agentos-chat",
+    "harness",
+    "fenn-files",
+    "bret-browser",
+    "cory-text"
+  ],
+  "systemApps": [
+    "agentos-pet"
+  ]
+}

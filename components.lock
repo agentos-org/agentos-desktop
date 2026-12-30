@@ -1,0 +1,196 @@
+{
+  "schemaVersion": 1,
+  "releaseTag": "components-v2026-12-30-152102",
+  "repository": "agentos-org/agentos-desktop",
+  "generatedAt": "2026-12-30T07:22:16Z",
+  "components": {
+    "agent_server": {
+      "darwin-arm64": {
+        "file": "agent_server-darwin-arm64.tar.gz",
+        "digest": "sha256:47d8013276bab44caf0a25e53cb762be6a76fca6dbb76bb00ce6a04cae92fa59",
+        "size": 61090598,
+        "sourceCommit": "d4b97ec87ca884e00ba620483616e3e646a65e54"
+      },
+      "windows-x64": {
+        "file": "agent_server-windows-x64.tar.gz",
+        "digest": "sha256:0000000000000000000000000000000000000000000000000000000000000000",
+        "size": 0,
+        "sourceCommit": ""
+      }
+    },
+    "opentool-cli": {
+      "darwin-arm64": {
+        "file": "opentool-cli-darwin-arm64.tar.gz",
+        "digest": "sha256:4c5f094f7c23c27e3737034d3378b1b8e76160c3d5e32d162e36148e95c2da1e",
+        "size": 7508734,
+        "sourceCommit": "73bf44b9396c3faeecdcc9785e469ad5133bb469"
+      },
+      "windows-x64": {
+        "file": "opentool-cli-windows-x64.tar.gz",
+        "digest": "sha256:0000000000000000000000000000000000000000000000000000000000000000",
+        "size": 0,
+        "sourceCommit": ""
+      }
+    },
+    "opentool-daemon": {
+      "darwin-arm64": {
+        "file": "opentool-daemon-darwin-arm64.tar.gz",
+        "digest": "sha256:c2627ce8cbec9b72953b63edd701586de40162f74c0253900b48bfe36b2546f8",
+        "size": 7915408,
+        "sourceCommit": "7bf25b745c3b2c73ae00556e82494bad135a9e6f"
+      },
+      "windows-x64": {
+        "file": "opentool-daemon-windows-x64.tar.gz",
+        "digest": "sha256:0000000000000000000000000000000000000000000000000000000000000000",
+        "size": 0,
+        "sourceCommit": ""
+      }
+    },
+    "harness_server": {
+      "darwin-arm64": {
+        "file": "harness_server-darwin-arm64.tar.gz",
+        "digest": "sha256:fcf14bdc4278ec67d3b844554e3508c054a35d5779324f02f60e9381bafa9932",
+        "size": 361274808,
+        "sourceCommit": "732ea91349d7c6ab188cbb422f7569092c56cc36"
+      },
+      "windows-x64": {
+        "file": "harness_server-windows-x64.tar.gz",
+        "digest": "sha256:0000000000000000000000000000000000000000000000000000000000000000",
+        "size": 0,
+        "sourceCommit": ""
+      }
+    },
+    "bundled_apps": {
+      "darwin-arm64": {
+        "file": "bundled_apps-darwin-arm64.tar.gz",
+        "digest": "sha256:bbd986f7cd69433202e1844ab53e47821cf89eecacd8ecea6305195b7033f58f",
+        "size": 163316625,
+        "sourceCommit": ""
+      },
+      "windows-x64": {
+        "file": "bundled_apps-windows-x64.tar.gz",
+        "digest": "sha256:0000000000000000000000000000000000000000000000000000000000000000",
+        "size": 0,
+        "sourceCommit": ""
+      }
+    },
+    "opentool-server/file": {
+      "darwin-arm64": {
+        "file": "opentool-server-file-darwin-arm64.ots",
+        "digest": "sha256:cafb6194014ed7bc991d0cfc7169c60454927d3234f143cf40de58ef6bd9ea6f",
+        "size": 20164808,
+        "sourceCommit": ""
+      },
+      "windows-x64": {
+        "file": "opentool-server-file-windows-x64.ots",
+        "digest": "sha256:0000000000000000000000000000000000000000000000000000000000000000",
+        "size": 0,
+        "sourceCommit": ""
+      }
+    },
+    "opentool-server/websearch": {
+      "darwin-arm64": {
+        "file": "opentool-server-websearch-darwin-arm64.ots",
+        "digest": "sha256:ef764c1f3eab7999cde051b326b0593542f6f39db65d3a13a634b178e26308cd",
+        "size": 43012111,
+        "sourceCommit": ""
+      },
+      "windows-x64": {
+        "file": "opentool-server-websearch-windows-x64.ots",
+        "digest": "sha256:0000000000000000000000000000000000000000000000000000000000000000",
+        "size": 0,
+        "sourceCommit": ""
+      }
+    },
+    "opentool-server/markitdown": {
+      "darwin-arm64": {
+        "file": "opentool-server-markitdown-darwin-arm64.ots",
+        "digest": "sha256:e103269988b179fe56c74c93d6ec7f9585e690dfc1d6cffecfbcb0585aea93cd",
+        "size": 122023998,
+        "sourceCommit": ""
+      },
+      "windows-x64": {
+        "file": "opentool-server-markitdown-windows-x64.ots",
+        "digest": "sha256:0000000000000000000000000000000000000000000000000000000000000000",
+        "size": 0,
+        "sourceCommit": ""
+      }
+    },
+    "opentool-server/crawler": {
+      "darwin-arm64": {
+        "file": "opentool-server-crawler-darwin-arm64.ots",
+        "digest": "sha256:b180b0377a2865e79de7f59891d0cc1cf18cdb54fd337892dc42ac6b607a05b7",
+        "size": 686980846,
+        "sourceCommit": ""
+      },
+      "windows-x64": {
+        "file": "opentool-server-crawler-windows-x64.ots",
+        "digest": "sha256:0000000000000000000000000000000000000000000000000000000000000000",
+        "size": 0,
+        "sourceCommit": ""
+      }
+    },
+    "opentool-server/pty": {
+      "darwin-arm64": {
+        "file": "opentool-server-pty-darwin-arm64.ots",
+        "digest": "sha256:ccf30715ddaef0e517d48baccae66d92dbf6332b70d35f55c360649f73449f50",
+        "size": 77806608,
+        "sourceCommit": "bfbf06a44915fb13d4679c12186b0198aba30b0d"
+      },
+      "windows-x64": {
+        "file": "opentool-server-pty-windows-x64.ots",
+        "digest": "sha256:0000000000000000000000000000000000000000000000000000000000000000",
+        "size": 0,
+        "sourceCommit": ""
+      }
+    },
+    "bundled_apps/agentos-chat": {
+      "darwin-arm64": {
+        "file": "bundled_apps-agentos-chat-darwin-arm64.tar.gz",
+        "digest": "sha256:a9d9a7ed49d98d7a72fea497fc2754a2f120d02a4b8e8d2dc77876a99f202e94",
+        "size": 2904105,
+        "sourceCommit": "551c81d522901b256e524278b63cf3f7d25bac36"
+      }
+    },
+    "bundled_apps/harness": {
+      "darwin-arm64": {
+        "file": "bundled_apps-harness-darwin-arm64.tar.gz",
+        "digest": "sha256:4e10561da603c6d4a64edf03d1b077753dbd8fd53f32c0a93243d33139626cb9",
+        "size": 3597943,
+        "sourceCommit": "732ea91349d7c6ab188cbb422f7569092c56cc36"
+      }
+    },
+    "bundled_apps/fenn-files": {
+      "darwin-arm64": {
+        "file": "bundled_apps-fenn-files-darwin-arm64.tar.gz",
+        "digest": "sha256:deeac541dcc11e2d42f3f25d1a0ded9236fb397388594a21e51a980629087fb5",
+        "size": 19985072,
+        "sourceCommit": "50eb2d5fbf8b28648cb6d216a577c11fba235b2f"
+      }
+    },
+    "bundled_apps/bret-browser": {
+      "darwin-arm64": {
+        "file": "bundled_apps-bret-browser-darwin-arm64.tar.gz",
+        "digest": "sha256:2b1130dee20c4b4855ffa65cbe49ac8841c2999f05cbd0805959d45ba837930f",
+        "size": 122891923,
+        "sourceCommit": "6b651790992d2c6611b99142be6a3b6725d1c8d0"
+      }
+    },
+    "bundled_apps/cory-text": {
+      "darwin-arm64": {
+        "file": "bundled_apps-cory-text-darwin-arm64.tar.gz",
+        "digest": "sha256:b729ff3dcba35e146141bb99f0e730500842afefdaddb70d0db313c2f49eebd1",
+        "size": 5170555,
+        "sourceCommit": "b16fadb8d3163f29d15ee1d00d33f5ad8b7e5201"
+      }
+    },
+    "bundled_apps/agentos-pet": {
+      "darwin-arm64": {
+        "file": "bundled_apps-agentos-pet-darwin-arm64.tar.gz",
+        "digest": "sha256:2be9b4371e45fd4831be998dfc90fa85083a369bd22ff6116a773b0dca532ea9",
+        "size": 8661866,
+        "sourceCommit": "af786cc416862d229111051e9f137bec397606d6"
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "agentos-harness-desktop",
+  "private": true,
+  "version": "0.1.55",
+  "packageManager": "pnpm@11.24.0",
+  "scripts": {
+    "build:preview": "node scripts/build-macos-preview.mjs",
+    "build:web": "node scripts/build-web.mjs",
+    "vitul": "vitul"
+  },
+  "devDependencies": {
+    "@litevar/vitul": "0.5.4"
+  }
+}

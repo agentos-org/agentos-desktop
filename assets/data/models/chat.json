@@ -1,0 +1,1280 @@
+{
+    "version": "2.0.0",
+    "mirror": "https://hf-mirror.com",
+    "models": [
+        {
+            "id": "gpt-oss-20b-F16",
+            "name": "gpt-oss-20b",
+            "description": "GPT OSS 20B parameters, professional-grade capability",
+            "descriptionZh": "GPT OSS 20B 参数，专业级能力",
+            "provider": "OpenAI",
+            "task": "chat",
+            "input": [
+                "text"
+            ],
+            "output": [
+                "text"
+            ],
+            "capabilities": {
+                "vision": false,
+                "tool_call": false,
+                "stream": true,
+                "reasoning": true
+            },
+            "parameters": "20B",
+            "paramsB": 20,
+            "quantization": "F16",
+            "sizeGB": 13.8,
+            "minRAMGB": 24,
+            "downloadUrl": "{mirror}/unsloth/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-F16.gguf",
+            "repoId": "unsloth/gpt-oss-20b-GGUF",
+            "context_size": 8192,
+            "max_output_tokens": 4096
+        },
+        {
+            "id": "gpt-oss-20b-Q8_0",
+            "name": "gpt-oss-20b",
+            "description": "GPT OSS 20B parameters, high-precision quantization for better results",
+            "descriptionZh": "GPT OSS 20B 参数，高精度量化，效果更佳",
+            "provider": "OpenAI",
+            "task": "chat",
+            "input": [
+                "text"
+            ],
+            "output": [
+                "text"
+            ],
+            "capabilities": {
+                "vision": false,
+                "tool_call": false,
+                "stream": true,
+                "reasoning": true
+            },
+            "parameters": "20B",
+            "paramsB": 20,
+            "quantization": "Q8_0",
+            "sizeGB": 12.1,
+            "minRAMGB": 16,
+            "downloadUrl": "{mirror}/unsloth/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-Q8_0.gguf",
+            "repoId": "unsloth/gpt-oss-20b-GGUF",
+            "context_size": 8192,
+            "max_output_tokens": 4096
+        },
+        {
+            "id": "gpt-oss-20b-Q4_K_M",
+            "name": "gpt-oss-20b",
+            "description": "GPT OSS 20B parameters, 4-bit K-quant medium quantization",
+            "descriptionZh": "GPT OSS 20B 参数，4-bit K-quant 中等量化",
+            "provider": "OpenAI",
+            "task": "chat",
+            "input": [
+                "text"
+            ],
+            "output": [
+                "text"
+            ],
+            "capabilities": {
+                "vision": false,
+                "tool_call": false,
+                "stream": true,
+                "reasoning": true
+            },
+            "parameters": "20B",
+            "paramsB": 20,
+            "quantization": "Q4_K_M",
+            "sizeGB": 11.6,
+            "minRAMGB": 12,
+            "downloadUrl": "{mirror}/unsloth/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-Q4_K_M.gguf",
+            "repoId": "unsloth/gpt-oss-20b-GGUF",
+            "context_size": 8192,
+            "max_output_tokens": 4096
+        },
+        {
+            "id": "qwen3.5-0.8b-q8_0",
+            "name": "qwen3.5-0.8b",
+            "description": "Qwen 3.5 0.8B parameters, high-precision quantization, lightweight local deployment",
+            "descriptionZh": "通义千问3.5代 0.8B 参数，高精度量化，轻量本地部署",
+            "provider": "Alibaba",
+            "task": "chat",
+            "input": [
+                "text",
+                "image"
+            ],
+            "output": [
+                "text"
+            ],
+            "capabilities": {
+                "vision": true,
+                "tool_call": true,
+                "stream": true,
+                "reasoning": true
+            },
+            "parameters": "0.8B",
+            "paramsB": 0.8,
+            "quantization": "Q8_0",
+            "sizeGB": 0.81,
+            "minRAMGB": 2,
+            "downloadUrl": "{mirror}/bartowski/Qwen_Qwen3.5-0.8B-GGUF/resolve/main/Qwen_Qwen3.5-0.8B-Q8_0.gguf",
+            "mmprojUrl": "{mirror}/bartowski/Qwen_Qwen3.5-0.8B-GGUF/resolve/main/mmproj-Qwen_Qwen3.5-0.8B-f16.gguf",
+            "mmprojSizeGB": 0.2,
+            "repoId": "bartowski/Qwen_Qwen3.5-0.8B-GGUF",
+            "context_size": 32768,
+            "max_output_tokens": 16384
+        },
+        {
+            "id": "qwen3.5-2b-q8_0",
+            "name": "qwen3.5-2b",
+            "description": "Qwen 3.5 2B parameters, ultra-compact quantization for memory-constrained scenarios",
+            "descriptionZh": "通义千问3.5代 2B 参数，极致压缩量化，适合显存紧张场景",
+            "provider": "Alibaba",
+            "task": "chat",
+            "input": [
+                "text",
+                "image"
+            ],
+            "output": [
+                "text"
+            ],
+            "capabilities": {
+                "vision": true,
+                "tool_call": true,
+                "stream": true,
+                "reasoning": true
+            },
+            "parameters": "2B",
+            "paramsB": 2,
+            "quantization": "Q8_0",
+            "sizeGB": 2.02,
+            "minRAMGB": 4,
+            "downloadUrl": "{mirror}/bartowski/Qwen_Qwen3.5-2B-GGUF/resolve/main/Qwen_Qwen3.5-2B-Q8_0.gguf",
+            "mmprojUrl": "{mirror}/bartowski/Qwen_Qwen3.5-2B-GGUF/resolve/main/mmproj-Qwen_Qwen3.5-2B-f16.gguf",
+            "mmprojSizeGB": 0.68,
+            "repoId": "bartowski/Qwen_Qwen3.5-2B-GGUF",
+            "context_size": 32768,
+            "max_output_tokens": 16384
+        },
+        {
+            "id": "qwen3.5-4b-q4_k_m",
+            "name": "qwen3.5-4b",
+            "description": "Qwen 3.5 4B parameters, balanced performance and resource usage",
+            "descriptionZh": "通义千问3.5代 4B 参数，平衡性能与资源占用",
+            "provider": "Alibaba",
+            "task": "chat",
+            "input": [
+                "text",
+                "image"
+            ],
+            "output": [
+                "text"
+            ],
+            "capabilities": {
+                "vision": true,
+                "tool_call": true,
+                "stream": true,
+                "reasoning": true
+            },
+            "parameters": "4B",
+            "paramsB": 4,
+            "quantization": "Q4_K_M",
+            "sizeGB": 2.87,
+            "minRAMGB": 6,
+            "downloadUrl": "{mirror}/bartowski/Qwen_Qwen3.5-4B-GGUF/resolve/main/Qwen_Qwen3.5-4B-Q4_K_M.gguf",
+            "mmprojUrl": "{mirror}/bartowski/Qwen_Qwen3.5-4B-GGUF/resolve/main/mmproj-Qwen_Qwen3.5-4B-f16.gguf",
+            "mmprojSizeGB": 0.67,
+            "repoId": "bartowski/Qwen_Qwen3.5-4B-GGUF",
+            "context_size": 32768,
+            "max_output_tokens": 16384
+        },
+        {
+            "id": "qwen3.5-4b-q8_0",
+            "name": "qwen3.5-4b",
+            "description": "Qwen 3.5 4B parameters, balanced performance and resource usage",
+            "descriptionZh": "通义千问3.5代 4B 参数，平衡性能与资源占用",
+            "provider": "Alibaba",
+            "task": "chat",
+            "input": [
+                "text",
+                "image"
+            ],
+            "output": [
+                "text"
+            ],
+            "capabilities": {
+                "vision": true,
+                "tool_call": true,
+                "stream": true,
+                "reasoning": true
+            },
+            "parameters": "4B",
+            "paramsB": 4,
+            "quantization": "Q8_0",
+            "sizeGB": 4.49,
+            "minRAMGB": 8,
+            "downloadUrl": "{mirror}/bartowski/Qwen_Qwen3.5-4B-GGUF/resolve/main/Qwen_Qwen3.5-4B-Q8_0.gguf",
+            "mmprojUrl": "{mirror}/bartowski/Qwen_Qwen3.5-4B-GGUF/resolve/main/mmproj-Qwen_Qwen3.5-4B-f16.gguf",
+            "mmprojSizeGB": 0.67,
+            "repoId": "bartowski/Qwen_Qwen3.5-4B-GGUF",
+            "context_size": 32768,
+            "max_output_tokens": 16384
+        },
+        {
+            "id": "qwen3.5-9b-q4_k_m",
+            "name": "qwen3.5-9b",
+            "description": "Qwen 3.5 9B parameters, suitable as a high-performance general-purpose model",
+            "descriptionZh": "通义千问3.5代 9B 参数，适合作为高性能通用模型",
+            "provider": "Alibaba",
+            "task": "chat",
+            "input": [
+                "text",
+                "image"
+            ],
+            "output": [
+                "text"
+            ],
+            "capabilities": {
+                "vision": true,
+                "tool_call": true,
+                "stream": true,
+                "reasoning": true
+            },
+            "parameters": "9B",
+            "paramsB": 9,
+            "quantization": "Q4_K_M",
+            "sizeGB": 5.89,
+            "minRAMGB": 12,
+            "downloadUrl": "{mirror}/bartowski/Qwen_Qwen3.5-9B-GGUF/resolve/main/Qwen_Qwen3.5-9B-Q4_K_M.gguf",
+            "mmprojUrl": "{mirror}/bartowski/Qwen_Qwen3.5-9B-GGUF/resolve/main/mmproj-Qwen_Qwen3.5-9B-f16.gguf",
+            "mmprojSizeGB": 0.92,
+            "repoId": "bartowski/Qwen_Qwen3.5-9B-GGUF",
+            "context_size": 32768,
+            "max_output_tokens": 16384
+        },
+        {
+            "id": "qwen3.5-9b-q8_0",
+            "name": "qwen3.5-9b",
+            "description": "Qwen 3.5 9B parameters, suitable as a high-performance general-purpose model",
+            "descriptionZh": "通义千问3.5代 9B 参数，适合作为高性能通用模型",
+            "provider": "Alibaba",
+            "task": "chat",
+            "input": [
+                "text",
+                "image"
+            ],
+            "output": [
+                "text"
+            ],
+            "capabilities": {
+                "vision": true,
+                "tool_call": true,
+                "stream": true,
+                "reasoning": true
+            },
+            "parameters": "9B",
+            "paramsB": 9,
+            "quantization": "Q8_0",
+            "sizeGB": 9.56,
+            "minRAMGB": 20,
+            "downloadUrl": "{mirror}/bartowski/Qwen_Qwen3.5-9B-GGUF/resolve/main/Qwen_Qwen3.5-9B-Q8_0.gguf",
+            "mmprojUrl": "{mirror}/bartowski/Qwen_Qwen3.5-9B-GGUF/resolve/main/mmproj-Qwen_Qwen3.5-9B-f16.gguf",
+            "mmprojSizeGB": 0.92,
+            "repoId": "bartowski/Qwen_Qwen3.5-9B-GGUF",
+            "context_size": 32768,
+            "max_output_tokens": 16384
+        },
+        {
+            "id": "qwen3.6-27b-q8_0",
+            "name": "qwen3.6-27b",
+            "description": "Qwen 3.6 27B parameters, professional-grade local deployment",
+            "descriptionZh": "通义千问3.6代 27B 参数，专业级本地部署",
+            "provider": "Alibaba",
+            "task": "chat",
+            "input": [
+                "text",
+                "image"
+            ],
+            "output": [
+                "text"
+            ],
+            "capabilities": {
+                "vision": true,
+                "tool_call": true,
+                "stream": true,
+                "reasoning": true
+            },
+            "parameters": "27B",
+            "paramsB": 27,
+            "quantization": "Q8_0",
+            "sizeGB": 28.6,
+            "minRAMGB": 56,
+            "downloadUrl": "{mirror}/unsloth/Qwen3.6-27B-GGUF/resolve/main/Qwen3.6-27B-Q8_0.gguf",
+            "mmprojUrl": "{mirror}/unsloth/Qwen3.6-27B-GGUF/resolve/main/mmproj-F16.gguf",
+            "mmprojSizeGB": 0.93,
+            "repoId": "unsloth/Qwen3.6-27B-GGUF",
+            "context_size": 32768,
+            "max_output_tokens": 16384
+        },
+        {
+            "id": "qwen3.6-27b-q4_k_m",
+            "name": "qwen3.6-27b",
+            "description": "Qwen 3.6 27B parameters, balanced performance and resource usage",
+            "descriptionZh": "通义千问3.6代 27B 参数，平衡性能与资源占用",
+            "provider": "Alibaba",
+            "task": "chat",
+            "input": [
+                "text",
+                "image"
+            ],
+            "output": [
+                "text"
+            ],
+            "capabilities": {
+                "vision": true,
+                "tool_call": true,
+                "stream": true,
+                "reasoning": true
+            },
+            "parameters": "27B",
+            "paramsB": 27,
+            "quantization": "Q4_K_M",
+            "sizeGB": 16.8,
+            "minRAMGB": 32,
+            "downloadUrl": "{mirror}/unsloth/Qwen3.6-27B-GGUF/resolve/main/Qwen3.6-27B-Q4_K_M.gguf",
+            "mmprojUrl": "{mirror}/unsloth/Qwen3.6-27B-GGUF/resolve/main/mmproj-F16.gguf",
+            "mmprojSizeGB": 0.93,
+            "repoId": "unsloth/Qwen3.6-27B-GGUF",
+            "context_size": 32768,
+            "max_output_tokens": 16384
+        },
+        {
+            "id": "qwen3.6-35b-a3b-q8_0",
+            "name": "qwen3.6-35b-a3b",
+            "description": "Qwen 3.6 35B MoE model, 3B active parameters, high efficiency low energy, recommended",
+            "descriptionZh": "通义千问3.6代 35B MoE 模型，实际激活 3B 参数，高能低耗，推荐选择",
+            "provider": "Alibaba",
+            "task": "chat",
+            "input": [
+                "text",
+                "image"
+            ],
+            "output": [
+                "text"
+            ],
+            "capabilities": {
+                "vision": true,
+                "tool_call": true,
+                "stream": true,
+                "reasoning": true
+            },
+            "parameters": "35B",
+            "paramsB": 35,
+            "quantization": "Q8_0",
+            "sizeGB": 36.9,
+            "minRAMGB": 72,
+            "downloadUrl": "{mirror}/bartowski/Qwen_Qwen3.6-35B-A3B-GGUF/resolve/main/Qwen_Qwen3.6-35B-A3B-Q8_0.gguf",
+            "mmprojUrl": "{mirror}/bartowski/Qwen_Qwen3.6-35B-A3B-GGUF/resolve/main/mmproj-Qwen_Qwen3.6-35B-A3B-f16.gguf",
+            "mmprojSizeGB": 0.9,
+            "repoId": "bartowski/Qwen_Qwen3.6-35B-A3B-GGUF",
+            "context_size": 32768,
+            "max_output_tokens": 16384
+        },
+        {
+            "id": "qwen3.6-35b-a3b-q4_k_m",
+            "name": "qwen3.6-35b-a3b",
+            "description": "Qwen 3.6 35B MoE model, 3B active parameters, high efficiency low energy, recommended",
+            "descriptionZh": "通义千问3.6代 35B MoE 模型，实际激活 3B 参数，高能低耗，推荐选择",
+            "provider": "Alibaba",
+            "task": "chat",
+            "input": [
+                "text",
+                "image"
+            ],
+            "output": [
+                "text"
+            ],
+            "capabilities": {
+                "vision": true,
+                "tool_call": true,
+                "stream": true,
+                "reasoning": true
+            },
+            "parameters": "35B",
+            "paramsB": 35,
+            "quantization": "Q4_K_M",
+            "sizeGB": 20,
+            "minRAMGB": 40,
+            "downloadUrl": "{mirror}/bartowski/Qwen_Qwen3.6-35B-A3B-GGUF/resolve/main/Qwen_Qwen3.6-35B-A3B-Q8_0.gguf",
+            "mmprojUrl": "{mirror}/bartowski/Qwen_Qwen3.6-35B-A3B-GGUF/resolve/main/mmproj-Qwen_Qwen3.6-35B-A3B-f16.gguf",
+            "mmprojSizeGB": 0.9,
+            "repoId": "bartowski/Qwen_Qwen3.6-35B-A3B-GGUF",
+            "context_size": 32768,
+            "max_output_tokens": 16384
+        },
+        {
+            "id": "qwen3.8-27b-q4_k_m",
+            "name": "qwen3.8-27b",
+            "description": "Qwen 3.8 27B parameters, balanced performance and resource usage",
+            "descriptionZh": "通义千问3.8代 27B 参数，平衡性能与资源占用",
+            "provider": "Alibaba",
+            "task": "chat",
+            "input": [
+                "text",
+                "image"
+            ],
+            "output": [
+                "text"
+            ],
+            "capabilities": {
+                "vision": true,
+                "tool_call": true,
+                "stream": true,
+                "reasoning": true
+            },
+            "parameters": "27B",
+            "paramsB": 27,
+            "quantization": "Q4_K_M",
+            "sizeGB": 16.5,
+            "minRAMGB": 32,
+            "downloadUrl": "{mirror}/unsloth/Qwen3.8-27B-GGUF/resolve/main/Qwen3.8-27B-UD-Q4_K_M.gguf",
+            "mmprojUrl": "{mirror}/unsloth/Qwen3.8-27B-GGUF/resolve/main/mmproj-F16.gguf",
+            "mmprojSizeGB": 0.93,
+            "repoId": "unsloth/Qwen3.8-27B-GGUF",
+            "context_size": 32768,
+            "max_output_tokens": 16384
+        },
+        {
+            "id": "qwen3.8-27b-q8_0",
+            "name": "qwen3.8-27b",
+            "description": "Qwen 3.8 27B parameters, professional-grade local deployment",
+            "descriptionZh": "通义千问3.8代 27B 参数，专业级本地部署",
+            "provider": "Alibaba",
+            "task": "chat",
+            "input": [
+                "text",
+                "image"
+            ],
+            "output": [
+                "text"
+            ],
+            "capabilities": {
+                "vision": true,
+                "tool_call": true,
+                "stream": true,
+                "reasoning": true
+            },
+            "parameters": "27B",
+            "paramsB": 27,
+            "quantization": "Q8_0",
+            "sizeGB": 29,
+            "minRAMGB": 56,
+            "downloadUrl": "{mirror}/unsloth/Qwen3.8-27B-GGUF/resolve/main/Qwen3.8-27B-Q8_0.gguf",
+            "mmprojUrl": "{mirror}/unsloth/Qwen3.8-27B-GGUF/resolve/main/mmproj-F16.gguf",
+            "mmprojSizeGB": 0.93,
+            "repoId": "unsloth/Qwen3.8-27B-GGUF",
+            "context_size": 32768,
+            "max_output_tokens": 16384
+        },
+        {
+            "id": "qwen3.8-35b-a3b-q4_k_m",
+            "name": "qwen3.8-35b-a3b",
+            "description": "Qwen 3.8 35B MoE model, 3B active parameters, high efficiency low energy, recommended",
+            "descriptionZh": "通义千问3.8代 35B MoE 模型，实际激活 3B 参数，高能低耗，推荐选择",
+            "provider": "Alibaba",
+            "task": "chat",
+            "input": [
+                "text"
+            ],
+            "output": [
+                "text"
+            ],
+            "capabilities": {
+                "vision": false,
+                "tool_call": true,
+                "stream": true,
+                "reasoning": true
+            },
+            "parameters": "35B",
+            "paramsB": 35,
+            "quantization": "Q4_K_M",
+            "sizeGB": 22.1,
+            "minRAMGB": 40,
+            "downloadUrl": "{mirror}/unsloth/Qwen-AgentWorld-35B-A3B-GGUF/resolve/main/Qwen-AgentWorld-35B-A3B-UD-Q4_K_M.gguf",
+            "repoId": "unsloth/Qwen-AgentWorld-35B-A3B-GGUF",
+            "context_size": 32768,
+            "max_output_tokens": 16384
+        },
+        {
+            "id": "qwen3.8-35b-a3b-q8_0",
+            "name": "qwen3.8-35b-a3b",
+            "description": "Qwen 3.8 35B MoE model, 3B active parameters, high efficiency low energy, recommended",
+            "descriptionZh": "通义千问3.8代 35B MoE 模型，实际激活 3B 参数，高能低耗，推荐选择",
+            "provider": "Alibaba",
+            "task": "chat",
+            "input": [
+                "text"
+            ],
+            "output": [
+                "text"
+            ],
+            "capabilities": {
+                "vision": false,
+                "tool_call": true,
+                "stream": true,
+                "reasoning": true
+            },
+            "parameters": "35B",
+            "paramsB": 35,
+            "quantization": "Q8_0",
+            "sizeGB": 36.9,
+            "minRAMGB": 72,
+            "downloadUrl": "{mirror}/unsloth/Qwen-AgentWorld-35B-A3B-GGUF/resolve/main/Qwen-AgentWorld-35B-A3B-Q8_0.gguf",
+            "repoId": "unsloth/Qwen-AgentWorld-35B-A3B-GGUF",
+            "context_size": 32768,
+            "max_output_tokens": 16384
+        },
+        {
+            "id": "qwen4-35b-a3b-q4_k_m",
+            "name": "qwen4-35b-a3b",
+            "description": "Qwen 4 35B MoE model, 3B active parameters, native multimodal, high efficiency low energy, recommended",
+            "descriptionZh": "通义千问4代 35B MoE 模型，实际激活 3B 参数，原生多模态，高能低耗，推荐选择",
+            "provider": "Alibaba",
+            "task": "chat",
+            "input": [
+                "text",
+                "image"
+            ],
+            "output": [
+                "text"
+            ],
+            "capabilities": {
+                "vision": true,
+                "tool_call": true,
+                "stream": true,
+                "reasoning": true
+            },
+            "parameters": "35B",
+            "paramsB": 35,
+            "quantization": "Q4_K_M",
+            "sizeGB": 23.66,
+            "minRAMGB": 72,
+            "downloadUrl": "{mirror}/unsloth/Qwen4-35B-A3B-GGUF/resolve/main/UD-Q4_K_M/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf",
+            "pleUrl": "{mirror}/unsloth/Qwen4-35B-A3B-GGUF/resolve/main/UD-Q4_K_M/Qwen4-35B-A3B-UD-Q4_K_M-00002-of-00002.gguf",
+            "pleSizeGB": 11.52,
+            "mmprojUrl": "{mirror}/unsloth/Qwen4-35B-A3B-GGUF/resolve/main/mmproj-F16.gguf",
+            "mmprojSizeGB": 0.9,
+            "repoId": "unsloth/Qwen4-35B-A3B-GGUF",
+            "context_size": 32768,
+            "max_output_tokens": 16384
+        },
+        {
+            "id": "qwen4-35b-a3b-q8_0",
+            "name": "qwen4-35b-a3b",
+            "description": "Qwen 4 35B MoE model, 3B active parameters, native multimodal, high-precision quantization for better results",
+            "descriptionZh": "通义千问4代 35B MoE 模型，实际激活 3B 参数，原生多模态，高精度量化，效果更佳",
+            "provider": "Alibaba",
+            "task": "chat",
+            "input": [
+                "text",
+                "image"
+            ],
+            "output": [
+                "text"
+            ],
+            "capabilities": {
+                "vision": true,
+                "tool_call": true,
+                "stream": true,
+                "reasoning": true
+            },
+            "parameters": "35B",
+            "paramsB": 35,
+            "quantization": "Q8_0",
+            "sizeGB": 38.23,
+            "minRAMGB": 120,
+            "downloadUrl": "{mirror}/unsloth/Qwen4-35B-A3B-GGUF/resolve/main/Q8_0/Qwen4-35B-A3B-Q8_0-00001-of-00002.gguf",
+            "pleUrl": "{mirror}/unsloth/Qwen4-35B-A3B-GGUF/resolve/main/Q8_0/Qwen4-35B-A3B-Q8_0-00002-of-00002.gguf",
+            "pleSizeGB": 21.76,
+            "mmprojUrl": "{mirror}/unsloth/Qwen4-35B-A3B-GGUF/resolve/main/mmproj-F16.gguf",
+            "mmprojSizeGB": 0.9,
+            "repoId": "unsloth/Qwen4-35B-A3B-GGUF",
+            "context_size": 32768,
+            "max_output_tokens": 16384
+        },
+        {
+            "id": "gemma-4-E2B-it-q4_k_m",
+            "name": "gemma-4-E2B-it",
+            "description": "Gemma 4 E2B IT model, 2B active parameters",
+            "descriptionZh": "Gemma 4 E2B IT 模型，实际激活 2B 参数",
+            "provider": "Google",
+            "task": "chat",
+            "input": [
+                "text",
+                "image"
+            ],
+            "output": [
+                "text"
+            ],
+            "capabilities": {
+                "vision": true,
+                "tool_call": true,
+                "stream": true,
+                "reasoning": false
+            },
+            "parameters": "2B",
+            "paramsB": 2,
+            "quantization": "Q4_K_M",
+            "sizeGB": 3.11,
+            "minRAMGB": 6,
+            "downloadUrl": "{mirror}/unsloth/gemma-4-E2B-it-GGUF/resolve/main/gemma-4-E2B-it-Q4_K_M.gguf",
+            "mmprojUrl": "{mirror}/unsloth/gemma-4-E2B-it-GGUF/resolve/main/mmproj-F16.gguf",
+            "mmprojSizeGB": 0.99,
+            "repoId": "unsloth/gemma-4-E2B-it-GGUF",
+            "context_size": 8192,
+            "max_output_tokens": 4096
+        },
+        {
+            "id": "gemma-4-E4B-it-q4_k_m",
+            "name": "gemma-4-E4B-it",
+            "description": "Gemma 4 E4B IT model, 4B active parameters",
+            "descriptionZh": "Gemma 4 E4B IT 模型，实际激活 4B 参数",
+            "provider": "Google",
+            "task": "chat",
+            "input": [
+                "text",
+                "image"
+            ],
+            "output": [
+                "text"
+            ],
+            "capabilities": {
+                "vision": true,
+                "tool_call": true,
+                "stream": true,
+                "reasoning": false
+            },
+            "parameters": "4B",
+            "paramsB": 4,
+            "quantization": "Q4_K_M",
+            "sizeGB": 4.98,
+            "minRAMGB": 8,
+            "downloadUrl": "{mirror}/unsloth/gemma-4-E4B-it-GGUF/resolve/main/gemma-4-E4B-it-Q4_K_M.gguf",
+            "mmprojUrl": "{mirror}/unsloth/gemma-4-E4B-it-GGUF/resolve/main/mmproj-F16.gguf",
+            "mmprojSizeGB": 0.99,
+            "repoId": "unsloth/gemma-4-E4B-it-GGUF",
+            "context_size": 8192,
+            "max_output_tokens": 4096
+        },
+        {
+            "id": "gemma-4-12B-it-q8_0",
+            "name": "gemma-4-12B-it",
+            "description": "Gemma 4 12B IT model, 12B active parameters",
+            "descriptionZh": "Gemma 4 12B IT 模型，实际激活 12B 参数",
+            "provider": "Google",
+            "task": "chat",
+            "input": [
+                "text",
+                "image"
+            ],
+            "output": [
+                "text"
+            ],
+            "capabilities": {
+                "vision": true,
+                "tool_call": true,
+                "stream": true,
+                "reasoning": false
+            },
+            "parameters": "12B",
+            "paramsB": 12,
+            "quantization": "Q8_0",
+            "sizeGB": 12.7,
+            "minRAMGB": 24,
+            "downloadUrl": "{mirror}/Abiray/gemma-4-12b-it-GGUF/resolve/main/gemma-4-12b-it-Q8_0.gguf",
+            "mmprojUrl": "{mirror}/Abiray/gemma-4-12b-it-GGUF/resolve/main/mmproj-F16.gguf",
+            "mmprojSizeGB": 0.12,
+            "repoId": "Abiray/gemma-4-12b-it-GGUF",
+            "context_size": 8192,
+            "max_output_tokens": 4096
+        },
+        {
+            "id": "gemma-4-26B-A4B-it-q4_k_m",
+            "name": "gemma-4-26B-A4B-it",
+            "description": "Gemma 4 26B MoE model, 4B active parameters",
+            "descriptionZh": "Gemma 4 26B MoE 模型，实际激活 4B 参数",
+            "provider": "Google",
+            "task": "chat",
+            "input": [
+                "text",
+                "image"
+            ],
+            "output": [
+                "text"
+            ],
+            "capabilities": {
+                "vision": true,
+                "tool_call": true,
+                "stream": true,
+                "reasoning": false
+            },
+            "parameters": "26B",
+            "paramsB": 26,
+            "quantization": "Q4_K_M",
+            "sizeGB": 16.9,
+            "minRAMGB": 32,
+            "downloadUrl": "{mirror}/unsloth/gemma-4-26B-A4B-it-GGUF/resolve/main/gemma-4-26B-A4B-it-UD-Q4_K_M.gguf",
+            "mmprojUrl": "{mirror}/unsloth/gemma-4-26B-A4B-it-GGUF/resolve/main/mmproj-F16.gguf",
+            "mmprojSizeGB": 1.19,
+            "repoId": "unsloth/gemma-4-26B-A4B-it-GGUF",
+            "context_size": 8192,
+            "max_output_tokens": 4096
+        },
+        {
+            "id": "gemma-4-26B-A4B-it-q8_0",
+            "name": "gemma-4-26B-A4B-it",
+            "description": "Gemma 4 26B MoE model, 26B active parameters",
+            "descriptionZh": "Gemma 4 26B MoE 模型，实际激活 26B 参数，高精度量化，效果更佳",
+            "provider": "Google",
+            "task": "chat",
+            "input": [
+                "text",
+                "image"
+            ],
+            "output": [
+                "text"
+            ],
+            "capabilities": {
+                "vision": true,
+                "tool_call": true,
+                "stream": true,
+                "reasoning": false
+            },
+            "parameters": "26B",
+            "paramsB": 26,
+            "quantization": "Q8_0",
+            "sizeGB": 26.9,
+            "minRAMGB": 56,
+            "downloadUrl": "{mirror}/unsloth/gemma-4-26B-A4B-it-GGUF/resolve/main/gemma-4-26B-A4B-it-Q8_0.gguf",
+            "mmprojUrl": "{mirror}/unsloth/gemma-4-26B-A4B-it-GGUF/resolve/main/mmproj-F16.gguf",
+            "mmprojSizeGB": 1.19,
+            "repoId": "unsloth/gemma-4-26B-A4B-it-GGUF",
+            "context_size": 8192,
+            "max_output_tokens": 4096
+        },
+        {
+            "id": "gemma-4-31B-it-q4_k_m",
+            "name": "gemma-4-31B-it",
+            "description": "Gemma 4 31B IT model, 31B active parameters",
+            "descriptionZh": "Gemma 4 31B IT 模型，实际激活 31B 参数",
+            "provider": "Google",
+            "task": "chat",
+            "input": [
+                "text",
+                "image"
+            ],
+            "output": [
+                "text"
+            ],
+            "capabilities": {
+                "vision": true,
+                "tool_call": true,
+                "stream": true,
+                "reasoning": false
+            },
+            "parameters": "31B",
+            "paramsB": 31,
+            "quantization": "Q4_K_M",
+            "sizeGB": 18.3,
+            "minRAMGB": 36,
+            "downloadUrl": "{mirror}/unsloth/gemma-4-31B-it-GGUF/resolve/main/gemma-4-31B-it-Q4_K_M.gguf",
+            "mmprojUrl": "{mirror}/unsloth/gemma-4-31B-it-GGUF/resolve/main/mmproj-F16.gguf",
+            "mmprojSizeGB": 1.2,
+            "repoId": "unsloth/gemma-4-31B-it-GGUF",
+            "context_size": 8192,
+            "max_output_tokens": 4096
+        },
+        {
+            "id": "gemma-4-31B-it-q8_0",
+            "name": "gemma-4-31B-it",
+            "description": "Gemma 4 31B IT model, 31B active parameters",
+            "descriptionZh": "Gemma 4 31B IT 模型，实际激活 31B 参数，高精度量化，效果更佳",
+            "provider": "Google",
+            "task": "chat",
+            "input": [
+                "text",
+                "image"
+            ],
+            "output": [
+                "text"
+            ],
+            "capabilities": {
+                "vision": true,
+                "tool_call": true,
+                "stream": true,
+                "reasoning": false
+            },
+            "parameters": "31B",
+            "paramsB": 31,
+            "quantization": "Q8_0",
+            "sizeGB": 32.6,
+            "minRAMGB": 64,
+            "downloadUrl": "{mirror}/unsloth/gemma-4-31B-it-GGUF/resolve/main/gemma-4-31B-it-Q8_0.gguf",
+            "mmprojUrl": "{mirror}/unsloth/gemma-4-31B-it-GGUF/resolve/main/mmproj-F16.gguf",
+            "mmprojSizeGB": 1.2,
+            "repoId": "unsloth/gemma-4-31B-it-GGUF",
+            "context_size": 8192,
+            "max_output_tokens": 4096
+        },
+        {
+            "id": "MiniCPM-V-4.7-35B-A3B-q4_k_m",
+            "name": "MiniCPM-V-4.7-35B-A3B",
+            "description": "MiniCPM-V 4.7 35B MoE vision model, 3B active parameters, image understanding with efficient on-device inference, balanced quantization",
+            "descriptionZh": "MiniCPM-V 4.7 35B MoE 视觉模型，实际激活 3B 参数，支持图像理解，端侧推理高效，均衡量化",
+            "provider": "OpenBMB",
+            "task": "chat",
+            "input": [
+                "text",
+                "image"
+            ],
+            "output": [
+                "text"
+            ],
+            "capabilities": {
+                "vision": true,
+                "tool_call": true,
+                "stream": true,
+                "reasoning": false
+            },
+            "parameters": "35B",
+            "paramsB": 35,
+            "quantization": "Q4_K_M",
+            "sizeGB": 21.17,
+            "minRAMGB": 40,
+            "downloadUrl": "{mirror}/openbmb/MiniCPM-V-4.7-35B-A3B-gguf/resolve/main/MiniCPM-V-4_7-35B-A3B-Q4_K_M.gguf",
+            "mmprojUrl": "{mirror}/openbmb/MiniCPM-V-4.7-35B-A3B-gguf/resolve/main/mmproj-model-f16.gguf",
+            "mmprojSizeGB": 1.12,
+            "repoId": "openbmb/MiniCPM-V-4.7-35B-A3B-gguf",
+            "context_size": 32768,
+            "max_output_tokens": 16384
+        },
+        {
+            "id": "MiniCPM-V-4.7-35B-A3B-q8_0",
+            "name": "MiniCPM-V-4.7-35B-A3B",
+            "description": "MiniCPM-V 4.7 35B MoE vision model, 3B active parameters, image understanding with efficient on-device inference, high-precision quantization",
+            "descriptionZh": "MiniCPM-V 4.7 35B MoE 视觉模型，实际激活 3B 参数，支持图像理解，端侧推理高效，高精度量化，效果更佳",
+            "provider": "OpenBMB",
+            "task": "chat",
+            "input": [
+                "text",
+                "image"
+            ],
+            "output": [
+                "text"
+            ],
+            "capabilities": {
+                "vision": true,
+                "tool_call": true,
+                "stream": true,
+                "reasoning": false
+            },
+            "parameters": "35B",
+            "paramsB": 35,
+            "quantization": "Q8_0",
+            "sizeGB": 36.9,
+            "minRAMGB": 72,
+            "downloadUrl": "{mirror}/openbmb/MiniCPM-V-4.7-35B-A3B-gguf/resolve/main/MiniCPM-V-4_7-35B-A3B-Q8_0.gguf",
+            "mmprojUrl": "{mirror}/openbmb/MiniCPM-V-4.7-35B-A3B-gguf/resolve/main/mmproj-model-f16.gguf",
+            "mmprojSizeGB": 1.12,
+            "repoId": "openbmb/MiniCPM-V-4.7-35B-A3B-gguf",
+            "context_size": 32768,
+            "max_output_tokens": 16384
+        },
+        {
+            "id": "LFM3-1.7B-q4_k_m",
+            "name": "LFM3-1.7B",
+            "description": "LFM3 1.7B lightweight agent model with native tool calling and 256K context, balanced quantization",
+            "descriptionZh": "LFM3 1.7B 轻量智能体模型，原生支持工具调用，256K 长上下文，均衡量化",
+            "provider": "Liquid AI",
+            "task": "chat",
+            "input": [
+                "text"
+            ],
+            "output": [
+                "text"
+            ],
+            "capabilities": {
+                "vision": false,
+                "tool_call": true,
+                "stream": true,
+                "reasoning": true
+            },
+            "parameters": "1.7B",
+            "paramsB": 1.7,
+            "quantization": "Q4_K_M",
+            "sizeGB": 1.1,
+            "minRAMGB": 4,
+            "downloadUrl": "{mirror}/LiquidAI/LFM3-1.7B-GGUF/resolve/main/LFM3-1.7B-Q4_K_M.gguf",
+            "repoId": "LiquidAI/LFM3-1.7B-GGUF",
+            "context_size": 32768,
+            "max_output_tokens": 16384
+        },
+        {
+            "id": "LFM3-1.7B-q8_0",
+            "name": "LFM3-1.7B",
+            "description": "LFM3 1.7B lightweight agent model with native tool calling and 256K context, high-precision quantization",
+            "descriptionZh": "LFM3 1.7B 轻量智能体模型，原生支持工具调用，256K 长上下文，高精度量化，效果更佳",
+            "provider": "Liquid AI",
+            "task": "chat",
+            "input": [
+                "text"
+            ],
+            "output": [
+                "text"
+            ],
+            "capabilities": {
+                "vision": false,
+                "tool_call": true,
+                "stream": true,
+                "reasoning": true
+            },
+            "parameters": "1.7B",
+            "paramsB": 1.7,
+            "quantization": "Q8_0",
+            "sizeGB": 1.85,
+            "minRAMGB": 4,
+            "downloadUrl": "{mirror}/LiquidAI/LFM3-1.7B-GGUF/resolve/main/LFM3-1.7B-Q8_0.gguf",
+            "repoId": "LiquidAI/LFM3-1.7B-GGUF",
+            "context_size": 32768,
+            "max_output_tokens": 16384
+        },
+        {
+            "id": "Nanbeige4.3-33B-q4_k_m",
+            "name": "Nanbeige4.3-33B",
+            "description": "Nanbeige 4.3 33B dense agent and reasoning model, strong at agentic coding and professional cowork tasks, balanced quantization",
+            "descriptionZh": "南北阁 4.3 33B 稠密智能体推理模型，擅长智能体编程与专业协作任务，均衡量化",
+            "provider": "Nanbeige",
+            "task": "chat",
+            "input": [
+                "text"
+            ],
+            "output": [
+                "text"
+            ],
+            "capabilities": {
+                "vision": false,
+                "tool_call": true,
+                "stream": true,
+                "reasoning": true
+            },
+            "parameters": "33B",
+            "paramsB": 33,
+            "quantization": "Q4_K_M",
+            "sizeGB": 20.79,
+            "minRAMGB": 40,
+            "downloadUrl": "{mirror}/bartowski/Nanbeige_Nanbeige4.3-33B-GGUF/resolve/main/Nanbeige_Nanbeige4.3-33B-Q4_K_M.gguf",
+            "repoId": "bartowski/Nanbeige_Nanbeige4.3-33B-GGUF",
+            "context_size": 32768,
+            "max_output_tokens": 16384
+        },
+        {
+            "id": "Nanbeige4.3-33B-q8_0",
+            "name": "Nanbeige4.3-33B",
+            "description": "Nanbeige 4.3 33B dense agent and reasoning model, strong at agentic coding and professional cowork tasks, high-precision quantization",
+            "descriptionZh": "南北阁 4.3 33B 稠密智能体推理模型，擅长智能体编程与专业协作任务，高精度量化，效果更佳",
+            "provider": "Nanbeige",
+            "task": "chat",
+            "input": [
+                "text"
+            ],
+            "output": [
+                "text"
+            ],
+            "capabilities": {
+                "vision": false,
+                "tool_call": true,
+                "stream": true,
+                "reasoning": true
+            },
+            "parameters": "33B",
+            "paramsB": 33,
+            "quantization": "Q8_0",
+            "sizeGB": 35.2,
+            "minRAMGB": 72,
+            "downloadUrl": "{mirror}/bartowski/Nanbeige_Nanbeige4.3-33B-GGUF/resolve/main/Nanbeige_Nanbeige4.3-33B-Q8_0.gguf",
+            "repoId": "bartowski/Nanbeige_Nanbeige4.3-33B-GGUF",
+            "context_size": 32768,
+            "max_output_tokens": 16384
+        },
+        {
+            "id": "Inkling-2-Mini-q4_k_m",
+            "name": "Inkling-2-Mini",
+            "description": "Inkling 2 Mini 26B looped MoE model, 3.4B active parameters, image and text input, strong at coding and agentic tasks, balanced quantization",
+            "descriptionZh": "Inkling 2 Mini 26B 循环 MoE 模型，实际激活 3.4B 参数，支持图文输入，擅长编程与智能体任务，均衡量化",
+            "provider": "Thinking Machines",
+            "task": "chat",
+            "input": [
+                "text",
+                "image"
+            ],
+            "output": [
+                "text"
+            ],
+            "capabilities": {
+                "vision": true,
+                "tool_call": true,
+                "stream": true,
+                "reasoning": true
+            },
+            "parameters": "26B",
+            "paramsB": 26.4,
+            "quantization": "Q4_K_M",
+            "sizeGB": 16.61,
+            "minRAMGB": 32,
+            "downloadUrl": "{mirror}/unsloth/Inkling-2-Mini-GGUF/resolve/main/Inkling-2-Mini-UD-Q4_K_M.gguf",
+            "mmprojUrl": "{mirror}/unsloth/Inkling-2-Mini-GGUF/resolve/main/mmproj-F16.gguf",
+            "mmprojSizeGB": 0.64,
+            "repoId": "unsloth/Inkling-2-Mini-GGUF",
+            "context_size": 32768,
+            "max_output_tokens": 16384
+        },
+        {
+            "id": "Inkling-2-Mini-q8_k_xl",
+            "name": "Inkling-2-Mini",
+            "description": "Inkling 2 Mini 26B looped MoE model, 3.4B active parameters, image and text input, strong at coding and agentic tasks, full-precision quantization",
+            "descriptionZh": "Inkling 2 Mini 26B 循环 MoE 模型，实际激活 3.4B 参数，支持图文输入，擅长编程与智能体任务，全精度量化，效果最佳",
+            "provider": "Thinking Machines",
+            "task": "chat",
+            "input": [
+                "text",
+                "image"
+            ],
+            "output": [
+                "text"
+            ],
+            "capabilities": {
+                "vision": true,
+                "tool_call": true,
+                "stream": true,
+                "reasoning": true
+            },
+            "parameters": "26B",
+            "paramsB": 26.4,
+            "quantization": "Q8_K_XL",
+            "sizeGB": 22.87,
+            "minRAMGB": 48,
+            "downloadUrl": "{mirror}/unsloth/Inkling-2-Mini-GGUF/resolve/main/Inkling-2-Mini-UD-Q8_K_XL.gguf",
+            "mmprojUrl": "{mirror}/unsloth/Inkling-2-Mini-GGUF/resolve/main/mmproj-F16.gguf",
+            "mmprojSizeGB": 0.64,
+            "repoId": "unsloth/Inkling-2-Mini-GGUF",
+            "context_size": 32768,
+            "max_output_tokens": 16384
+        },
+        {
+            "id": "MiMo-V2.6-Distill-Qwen-9B-q4_k_m",
+            "name": "MiMo-V2.6-Distill-Qwen-9B",
+            "description": "Xiaomi MiMo V2.6 Distill Qwen 9B agentic model, image and text input, strong at coding, tool use and general agent tasks, balanced quantization",
+            "descriptionZh": "小米 MiMo V2.6 Distill Qwen 9B 智能体模型，支持图文输入，擅长编程、工具调用与通用智能体任务，均衡量化",
+            "provider": "Xiaomi",
+            "task": "chat",
+            "input": [
+                "text",
+                "image"
+            ],
+            "output": [
+                "text"
+            ],
+            "capabilities": {
+                "vision": true,
+                "tool_call": true,
+                "stream": true,
+                "reasoning": true
+            },
+            "parameters": "9B",
+            "paramsB": 9,
+            "quantization": "Q4_K_M",
+            "sizeGB": 5.84,
+            "minRAMGB": 12,
+            "downloadUrl": "{mirror}/bartowski/MiMo-V2.6-Distill-Qwen-9B-GGUF/resolve/main/MiMo-V2.6-Distill-Qwen-9B-Q4_K_M.gguf",
+            "mmprojUrl": "{mirror}/bartowski/MiMo-V2.6-Distill-Qwen-9B-GGUF/resolve/main/mmproj-MiMo-V2.6-Distill-Qwen-9B-f16.gguf",
+            "mmprojSizeGB": 0.92,
+            "repoId": "bartowski/MiMo-V2.6-Distill-Qwen-9B-GGUF",
+            "context_size": 32768,
+            "max_output_tokens": 16384
+        },
+        {
+            "id": "MiMo-V2.6-Distill-Qwen-9B-q8_0",
+            "name": "MiMo-V2.6-Distill-Qwen-9B",
+            "description": "Xiaomi MiMo V2.6 Distill Qwen 9B agentic model, image and text input, strong at coding, tool use and general agent tasks, high-precision quantization",
+            "descriptionZh": "小米 MiMo V2.6 Distill Qwen 9B 智能体模型，支持图文输入，擅长编程、工具调用与通用智能体任务，高精度量化，效果更佳",
+            "provider": "Xiaomi",
+            "task": "chat",
+            "input": [
+                "text",
+                "image"
+            ],
+            "output": [
+                "text"
+            ],
+            "capabilities": {
+                "vision": true,
+                "tool_call": true,
+                "stream": true,
+                "reasoning": true
+            },
+            "parameters": "9B",
+            "paramsB": 9,
+            "quantization": "Q8_0",
+            "sizeGB": 9.55,
+            "minRAMGB": 20,
+            "downloadUrl": "{mirror}/bartowski/MiMo-V2.6-Distill-Qwen-9B-GGUF/resolve/main/MiMo-V2.6-Distill-Qwen-9B-Q8_0.gguf",
+            "mmprojUrl": "{mirror}/bartowski/MiMo-V2.6-Distill-Qwen-9B-GGUF/resolve/main/mmproj-MiMo-V2.6-Distill-Qwen-9B-f16.gguf",
+            "mmprojSizeGB": 0.92,
+            "repoId": "bartowski/MiMo-V2.6-Distill-Qwen-9B-GGUF",
+            "context_size": 32768,
+            "max_output_tokens": 16384
+        },
+        {
+            "id": "MiniCPM5-15B-A2.5B-q4_k_m",
+            "name": "MiniCPM5-15B-A2.5B",
+            "description": "MiniCPM5 15B-A2.5B sparse MoE model, 2.5B active parameters, hybrid thinking, tool calling and 512K long context for on-device agents, balanced quantization",
+            "descriptionZh": "MiniCPM5 15B-A2.5B 稀疏 MoE 模型，实际激活 2.5B 参数，支持混合思考、工具调用与 512K 长上下文，面向端侧智能体，均衡量化",
+            "provider": "OpenBMB",
+            "task": "chat",
+            "input": [
+                "text"
+            ],
+            "output": [
+                "text"
+            ],
+            "capabilities": {
+                "vision": false,
+                "tool_call": true,
+                "stream": true,
+                "reasoning": true
+            },
+            "parameters": "15B",
+            "paramsB": 15,
+            "quantization": "Q4_K_M",
+            "sizeGB": 9.12,
+            "minRAMGB": 20,
+            "downloadUrl": "{mirror}/openbmb/MiniCPM5-15B-A2.5B-GGUF/resolve/main/MiniCPM5-15B-A2.5B-Q4_K_M.gguf",
+            "repoId": "openbmb/MiniCPM5-15B-A2.5B-GGUF",
+            "context_size": 32768,
+            "max_output_tokens": 16384
+        },
+        {
+            "id": "MiniCPM5-15B-A2.5B-q8_0",
+            "name": "MiniCPM5-15B-A2.5B",
+            "description": "MiniCPM5 15B-A2.5B sparse MoE model, 2.5B active parameters, hybrid thinking, tool calling and 512K long context for on-device agents, high-precision quantization",
+            "descriptionZh": "MiniCPM5 15B-A2.5B 稀疏 MoE 模型，实际激活 2.5B 参数，支持混合思考、工具调用与 512K 长上下文，面向端侧智能体，高精度量化，效果更佳",
+            "provider": "OpenBMB",
+            "task": "chat",
+            "input": [
+                "text"
+            ],
+            "output": [
+                "text"
+            ],
+            "capabilities": {
+                "vision": false,
+                "tool_call": true,
+                "stream": true,
+                "reasoning": true
+            },
+            "parameters": "15B",
+            "paramsB": 15,
+            "quantization": "Q8_0",
+            "sizeGB": 15.97,
+            "minRAMGB": 32,
+            "downloadUrl": "{mirror}/openbmb/MiniCPM5-15B-A2.5B-GGUF/resolve/main/MiniCPM5-15B-A2.5B-Q8_0.gguf",
+            "repoId": "openbmb/MiniCPM5-15B-A2.5B-GGUF",
+            "context_size": 32768,
+            "max_output_tokens": 16384
+        },
+        {
+            "id": "Nanbeige4.3-3B-q4_k_m",
+            "name": "Nanbeige4.3-3B",
+            "description": "Nanbeige 4.3 3B lightweight agent and reasoning model with tool calling and 512K long context, smallest footprint for low-memory devices",
+            "descriptionZh": "南北阁 4.3 3B 轻量智能体推理模型，支持工具调用与 512K 长上下文，占用最小，适合低内存设备",
+            "provider": "Nanbeige",
+            "task": "chat",
+            "input": [
+                "text"
+            ],
+            "output": [
+                "text"
+            ],
+            "capabilities": {
+                "vision": false,
+                "tool_call": true,
+                "stream": true,
+                "reasoning": true
+            },
+            "parameters": "3B",
+            "paramsB": 3,
+            "quantization": "Q4_K_M",
+            "sizeGB": 2.79,
+            "minRAMGB": 6,
+            "downloadUrl": "{mirror}/Nanbeige/Nanbeige4.3-3B-GGUF/resolve/main/Nanbeige4.3-3B-Q4_K_M.gguf",
+            "repoId": "Nanbeige/Nanbeige4.3-3B-GGUF",
+            "context_size": 32768,
+            "max_output_tokens": 16384
+        },
+        {
+            "id": "Nanbeige4.3-3B-q6_k",
+            "name": "Nanbeige4.3-3B",
+            "description": "Nanbeige 4.3 3B lightweight agent and reasoning model with tool calling and 512K long context, balanced quality and speed, recommended",
+            "descriptionZh": "南北阁 4.3 3B 轻量智能体推理模型，支持工具调用与 512K 长上下文，质量与速度均衡，推荐选择",
+            "provider": "Nanbeige",
+            "task": "chat",
+            "input": [
+                "text"
+            ],
+            "output": [
+                "text"
+            ],
+            "capabilities": {
+                "vision": false,
+                "tool_call": true,
+                "stream": true,
+                "reasoning": true
+            },
+            "parameters": "3B",
+            "paramsB": 3,
+            "quantization": "Q6_K",
+            "sizeGB": 3.72,
+            "minRAMGB": 8,
+            "downloadUrl": "{mirror}/Nanbeige/Nanbeige4.3-3B-GGUF/resolve/main/Nanbeige4.3-3B-Q6_K.gguf",
+            "repoId": "Nanbeige/Nanbeige4.3-3B-GGUF",
+            "context_size": 32768,
+            "max_output_tokens": 16384
+        },
+        {
+            "id": "Nanbeige4.3-3B-q8_0",
+            "name": "Nanbeige4.3-3B",
+            "description": "Nanbeige 4.3 3B lightweight agent and reasoning model with tool calling and 512K long context, high-precision quantization for better results",
+            "descriptionZh": "南北阁 4.3 3B 轻量智能体推理模型，支持工具调用与 512K 长上下文，高精度量化，效果更佳",
+            "provider": "Nanbeige",
+            "task": "chat",
+            "input": [
+                "text"
+            ],
+            "output": [
+                "text"
+            ],
+            "capabilities": {
+                "vision": false,
+                "tool_call": true,
+                "stream": true,
+                "reasoning": true
+            },
+            "parameters": "3B",
+            "paramsB": 3,
+            "quantization": "Q8_0",
+            "sizeGB": 4.43,
+            "minRAMGB": 8,
+            "downloadUrl": "{mirror}/Nanbeige/Nanbeige4.3-3B-GGUF/resolve/main/Nanbeige4.3-3B-Q8_0.gguf",
+            "repoId": "Nanbeige/Nanbeige4.3-3B-GGUF",
+            "context_size": 32768,
+            "max_output_tokens": 16384
+        }
+    ]
+}
