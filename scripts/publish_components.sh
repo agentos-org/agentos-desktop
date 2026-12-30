@@ -365,7 +365,7 @@ files   = sys.argv[6 + 4*count  : 6 + 5*count]
 # Load existing lock or create new
 lock = {
     "schemaVersion": 1,
-    "releaseTag": tag,
+    "releaseTag": {},
     "repository": repo,
     "generatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
     "components": {},
@@ -376,7 +376,21 @@ if os.path.isfile(lock_file):
     except Exception:
         pass
 
-lock["releaseTag"] = tag
+# Migrate releaseTag from a plain string to a per-platform dict so that
+# publishing one platform does not overwrite the tag of another platform.
+existing_tag = lock.get("releaseTag", "")
+if isinstance(existing_tag, str):
+    # First migration: preserve the old string for every platform that already
+    # has at least one component entry, then switch to the dict format.
+    old_tag = existing_tag
+    lock["releaseTag"] = {}
+    if old_tag:
+        for comp in lock.get("components", {}).values():
+            for plat in comp:
+                if plat not in lock["releaseTag"]:
+                    lock["releaseTag"][plat] = old_tag
+lock["releaseTag"][platform] = tag
+
 lock["repository"] = repo
 lock.pop("forgeBaseUrl", None)
 lock["generatedAt"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")

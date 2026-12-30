@@ -10,7 +10,10 @@ archives instead of compiling from source.
 ```jsonc
 {
   "schemaVersion": 1,
-  "releaseTag": "components/v<date-or-version>",
+  "releaseTag": {
+    "darwin-arm64": "components/v<date-or-version>",
+    "windows-x64": "components/v<date-or-version>"
+  },
   "repository": "<owner>/<repo>",
   "generatedAt": "2026-12-23T00:00:00Z",
   "components": {
@@ -31,7 +34,7 @@ archives instead of compiling from source.
 | Field | Type | Description |
 |-------|------|-------------|
 | `schemaVersion` | int | Always `1` for this format. |
-| `releaseTag` | string | The GitHub release tag the assets are uploaded to. |
+| `releaseTag` | object | Per-platform release tags (`{"darwin-arm64": "...", "windows-x64": "..."}`). Legacy string format is still accepted for backward compatibility. |
 | `repository` | string | The `owner/repo` on GitHub that hosts the release. |
 | `generatedAt` | string | ISO 8601 UTC timestamp when the lock was generated. |
 | `components` | object | Per-component, per-platform download descriptors. |

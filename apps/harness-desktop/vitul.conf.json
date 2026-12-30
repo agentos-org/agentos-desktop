@@ -17,10 +17,14 @@
         "height": 820,
         "minWidth": 850,
         "minHeight": 600,
-        "resizable": true
+        "resizable": true,
+        "titleBarStyle": "Overlay",
+        "hiddenTitle": true,
+        "trafficLightPosition": { "x": 14, "y": 22 }
       }
     ],
     "security": {
+      "assetProtocol": { "enable": true, "scope": [] },
       "csp": null
     }
   },

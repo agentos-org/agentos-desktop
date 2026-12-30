@@ -9,6 +9,7 @@ use tauri::{
 use tauri_plugin_dialog::DialogExt;
 
 mod desktop_files;
+mod preview;
 mod terminal;
 
 const TRAY_ID: &str = "harness";
@@ -194,7 +195,9 @@ pub fn run() {
         .plugin(tauri_plugin_dialog::init())
         .manage(desktop_files::FileOperations::default())
         .manage(terminal::Terminals::default())
+        .manage(preview::Preview::default())
         .invoke_handler(tauri::generate_handler![
+            preview::preview_backend,
             pick_workspace_directory,
             open_workspace_directory,
             open_external_url,
@@ -202,6 +205,7 @@ pub fn run() {
             desktop_files::desktop_home,
             desktop_files::desktop_list_files,
             desktop_files::desktop_reveal_path,
+            desktop_files::desktop_media_asset,
             desktop_files::desktop_preview_file,
             desktop_files::desktop_open_file,
             desktop_files::desktop_mutate_files,
@@ -211,6 +215,10 @@ pub fn run() {
             terminal::desktop_terminal_close,
         ])
         .setup(|app| {
+            #[cfg(not(target_os = "macos"))]
+            if let Some(window) = app.get_webview_window("main") {
+                window.set_decorations(false)?;
+            }
             // Keep normal close behavior if the tray could not be created.
             if let Err(error) = setup_tray(app) {
                 eprintln!("failed to create Harness tray: {error}");

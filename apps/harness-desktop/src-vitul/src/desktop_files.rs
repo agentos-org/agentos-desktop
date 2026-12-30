@@ -51,6 +51,7 @@ pub struct Entry {
     name: String,
     directory: bool,
     size: u64,
+    modified_ms: Option<u64>,
 }
 
 #[derive(Serialize)]
@@ -88,6 +89,11 @@ pub async fn desktop_list_files(path: String, hidden: bool) -> Result<Directory>
                 name,
                 directory: metadata.is_dir(),
                 size: metadata.len(),
+                modified_ms: metadata
+                    .modified()
+                    .ok()
+                    .and_then(|time| time.duration_since(std::time::UNIX_EPOCH).ok())
+                    .map(|duration| duration.as_millis() as u64),
             });
         }
         entries.sort_by_cached_key(|entry| {
@@ -184,9 +190,68 @@ fn preview_media(path: &Path) -> Option<&'static str> {
             "ogg" => "audio/ogg",
             "mp4" | "m4v" => "video/mp4",
             "webm" => "video/webm",
+            "mov" => "video/quicktime",
+            "mkv" => "video/x-matroska",
+            "avi" => "video/x-msvideo",
+            "ogv" => "video/ogg",
+            "wmv" => "video/x-ms-wmv",
+            "heic" => "image/heic",
+            "heif" => "image/heif",
+            "tif" | "tiff" => "image/tiff",
             _ => return None,
         },
     )
+}
+
+#[cfg(target_os = "macos")]
+fn thumbnail_png(path: &Path, video: bool) -> Option<String> {
+    use std::ffi::{c_char, CStr, CString};
+    extern "C" {
+        fn harness_media_thumbnail(path: *const c_char, video: bool) -> *mut c_char;
+    }
+    let name = CString::new(path.to_str()?).ok()?;
+    // The synchronous bridge returns a strdup-owned base64 string or null.
+    unsafe {
+        let ptr = harness_media_thumbnail(name.as_ptr(), video);
+        if ptr.is_null() {
+            return None;
+        }
+        let png = CStr::from_ptr(ptr).to_string_lossy().into_owned();
+        libc::free(ptr.cast());
+        Some(format!("data:image/png;base64,{png}"))
+    }
+}
+
+// Grant access only to individual raster images and videos. The asset
+// protocol handles range requests without copying entire movies over IPC.
+#[tauri::command]
+pub async fn desktop_media_asset(
+    app: AppHandle,
+    path: String,
+    thumbnail: Option<bool>,
+) -> Result<String> {
+    tauri::async_runtime::spawn_blocking(move || {
+        let file = canonical(&absolute_path(&path)?)?;
+        let mime = preview_media(&file).unwrap_or_default();
+        if !file.is_file()
+            || mime == "image/svg+xml"
+            || !(mime.starts_with("image/") || mime.starts_with("video/"))
+        {
+            return Err("Unsupported media file".into());
+        }
+        if thumbnail == Some(true) {
+            #[cfg(target_os = "macos")]
+            if let Some(data) = thumbnail_png(&file, mime.starts_with("video/")) {
+                return Ok(data);
+            }
+        }
+        app.asset_protocol_scope()
+            .allow_file(&file)
+            .map_err(display)?;
+        path_string(&file)
+    })
+    .await
+    .map_err(display)?
 }
 
 #[tauri::command]
@@ -681,6 +746,20 @@ pub async fn desktop_mutate_files(app: AppHandle, operation: FileOperation) -> R
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[cfg(target_os = "macos")]
+    #[test]
+    fn thumbnails_downsample_images_and_reject_broken_files() {
+        let folder = tempfile::tempdir().unwrap();
+        let image = folder.path().join("sample.png");
+        fs::write(&image, include_bytes!("../icons/128x128@2x.png")).unwrap();
+        let url = thumbnail_png(&image, false).unwrap();
+        let bytes = STANDARD.decode(url.strip_prefix("data:image/png;base64,").unwrap()).unwrap();
+        let width = u32::from_be_bytes(bytes[16..20].try_into().unwrap());
+        assert!((1..=192).contains(&width));
+        fs::write(&image, "not an image").unwrap();
+        assert!(thumbnail_png(&image, false).is_none());
+    }
 
     #[test]
     fn transfers_preserve_existing_files_and_can_restore_moves() {

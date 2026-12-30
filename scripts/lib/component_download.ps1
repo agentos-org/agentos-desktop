@@ -78,10 +78,23 @@ function Get-ForgeBase {
 function Get-LockUrl {
     param([string]$Key)
     $repo = Read-LockTop "repository"
-    $tag  = Read-LockTop "releaseTag"
     $file = Read-LockField $Key "file"
     if (-not $file) { return "" }
     $base = Get-ForgeBase
+    # releaseTag may be a plain string (legacy) or a per-platform dict.
+    try {
+        $d = Get-Content $_LockFile -Raw | ConvertFrom-Json
+        $rt = $d.releaseTag
+        $plat = if ($script:DownloadPlatform) { $script:DownloadPlatform } else { $Platform }
+        if ($rt -is [string]) {
+            $tag = $rt
+        } else {
+            $tag = $rt.$plat
+        }
+    } catch {
+        $tag = ""
+    }
+    if (-not $tag) { return "" }
     # GITHUB_PROXY_PREFIX is only applied to github.com URLs
     if ($base -eq "https://github.com" -and $env:GITHUB_PROXY_PREFIX) {
         return "$($env:GITHUB_PROXY_PREFIX)${base}/${repo}/releases/download/${tag}/${file}"

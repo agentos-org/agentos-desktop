@@ -9,5 +9,15 @@ fn main() {
     fs::copy(&vitul_config, &tauri_config)
         .expect("failed to project Vitul configuration for tauri-build");
 
+    if env::var("CARGO_CFG_TARGET_OS").as_deref() == Ok("macos") {
+        println!("cargo:rerun-if-changed=src/media_thumbnail.m");
+        cc::Build::new()
+            .file("src/media_thumbnail.m")
+            .flag("-fobjc-arc")
+            .compile("harness_thumbnail");
+        for framework in ["AppKit", "AVFoundation", "CoreMedia", "ImageIO"] {
+            println!("cargo:rustc-link-lib=framework={framework}");
+        }
+    }
     tauri_build::build()
 }

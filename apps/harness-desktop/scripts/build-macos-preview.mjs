@@ -1,5 +1,5 @@
 import { execFileSync, spawnSync } from 'node:child_process';
-import { copyFileSync, existsSync, mkdirSync, mkdtempSync, readFileSync, renameSync, rmSync, writeFileSync } from 'node:fs';
+import { cpSync, copyFileSync, existsSync, mkdirSync, mkdtempSync, readFileSync, renameSync, rmSync, writeFileSync } from 'node:fs';
 import { homedir } from 'node:os';
 import { basename, dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -67,7 +67,7 @@ try {
     ...process.env,
     TAURI_APP_PATH: nativeDir,
     CARGO_TARGET_DIR: targetDir,
-    VITE_HARNESS_API_URL: 'http://127.0.0.1:17862/harnesskit',
+    VITE_HARNESS_BUNDLED_PREVIEW: process.env.VITE_HARNESS_API_URL ? '0' : '1',
   };
   run(vitul, ['build', '--no-bundle', '--ci', '--config', config, '--', '--locked'], env);
 
@@ -82,6 +82,19 @@ try {
       ...env,
       CARGO_TARGET_DIR: stagingDir,
     });
+    if (env.VITE_HARNESS_BUNDLED_PREVIEW === '1') {
+      const serverDir = join(projectDir, '../../packages/agentos-harness/web/server');
+      const output = join(stagingDir, 'server');
+      execFileSync('dart', ['build', 'cli', '--target', 'bin/server.dart', '--output', output], {
+        cwd: serverDir, stdio: 'inherit',
+      });
+      const host = join(stagedApp, 'Contents/Resources/preview-host');
+      cpSync(join(output, 'bundle'), host, { recursive: true });
+      for (const file of ['lib/libsqlite3.dylib', 'bin/server']) {
+        const flags = file === 'bin/server' ? ['--entitlements', join(projectDir, 'scripts/preview-host.entitlements')] : [];
+        run('/usr/bin/codesign', ['--force', '--sign', identity, '--timestamp=none', '--options', 'runtime', ...flags, join(host, file)]);
+      }
+    }
     run('/usr/bin/codesign', ['--force', '--sign', identity, '--timestamp=none', '--options', 'runtime', stagedApp]);
     run('/usr/bin/codesign', ['--verify', '--deep', '--strict', stagedApp]);
     const requirement = `anchor apple generic and identifier "${identifier}" and certificate leaf = H"${identity}"`;

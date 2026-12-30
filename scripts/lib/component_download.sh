@@ -86,10 +86,21 @@ lock_url() {
   local key="$1"
   local repo tag file base
   repo="$(lock_read_top "repository")"
-  tag="$(lock_read_top "releaseTag")"
   file="$(lock_read "$key" "file")"
   base="$(_detect_forge_base)"
   [ -n "$file" ] || return 1
+  # releaseTag may be a plain string (legacy) or a per-platform dict.
+  tag="$(python3 -c '
+import json, sys
+d = json.load(open(sys.argv[1]))
+rt = d.get("releaseTag", "")
+plat = sys.argv[2]
+if isinstance(rt, dict):
+    print(rt.get(plat, ""))
+else:
+    print(rt)
+' "$_LOCK_FILE" "${DOWNLOAD_PLATFORM:-$PLATFORM}" 2>/dev/null)"
+  [ -n "$tag" ] || return 1
   # GITHUB_PROXY_PREFIX is only applied to github.com URLs
   if [ "$base" = "https://github.com" ]; then
     echo "${GITHUB_PROXY_PREFIX:-}${base}/${repo}/releases/download/${tag}/${file}"

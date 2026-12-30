@@ -34,6 +34,15 @@ _forge_env_loaded=""
 _load_env_file() {
   [ -n "$_forge_env_loaded" ] && return
   _forge_env_loaded=1
+
+  # Clear any residual forge env vars from previous runs in this session
+  # so that commenting out .env entries actually takes effect.
+  unset AGENTOS_FORGE
+  unset AGENTOS_FORGE_URL
+  unset AGENTOS_FORGE_REPO
+  unset AGENTOS_FORGE_PREBUILDS_REPO
+  unset GITEA_TOKEN
+
   local env_file="${SCRIPT_DIR}/.env"
   if [ -f "$env_file" ]; then
     # Only import the variables we care about (avoid overwriting caller's vars)

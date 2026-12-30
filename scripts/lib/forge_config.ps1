@@ -30,6 +30,15 @@ $script:_forgeEnvLoaded = $false
 function _LoadEnvFile {
     if ($script:_forgeEnvLoaded) { return }
     $script:_forgeEnvLoaded = $true
+
+    # Clear any residual forge env vars from previous runs in this session
+    # so that commenting out .env entries actually takes effect.
+    Remove-Item Env:\AGENTOS_FORGE               -ErrorAction SilentlyContinue
+    Remove-Item Env:\AGENTOS_FORGE_URL           -ErrorAction SilentlyContinue
+    Remove-Item Env:\AGENTOS_FORGE_REPO          -ErrorAction SilentlyContinue
+    Remove-Item Env:\AGENTOS_FORGE_PREBUILDS_REPO -ErrorAction SilentlyContinue
+    Remove-Item Env:\GITEA_TOKEN                 -ErrorAction SilentlyContinue
+
     $envFile = Join-Path $ScriptDir ".env"
     if (-not (Test-Path $envFile)) { return }
     Get-Content $envFile -Encoding UTF8 | ForEach-Object {
